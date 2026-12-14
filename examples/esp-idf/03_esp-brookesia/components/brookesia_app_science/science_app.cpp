@@ -202,12 +202,12 @@ void ScienceApp::open(int id){
     detail_=box(root_,16,64,448,400,Bg);lv_obj_add_flag(detail_,LV_OBJ_FLAG_SCROLLABLE);lv_obj_set_scroll_dir(detail_,LV_DIR_VER);
     lv_obj_set_flex_flow(detail_,LV_FLEX_FLOW_COLUMN);lv_obj_set_style_pad_row(detail_,12,0);lv_obj_set_style_pad_bottom(detail_,12,0);
     if(!ok){card("未能读取资料","内置资料暂不可用");return;}
-    if(kind_==Physics){card("公式",science::formulas[id].formula);int count=0;
+    if(kind_==Physics){card("公式",science::formulas[id].formula);
     for(auto &r:study::rules)if(r.id==id){
         std::string name="代入计算  ";name+=r.names[0];name+=" / ";name+=r.names[1];
-        button(detail_,name,0,0,430,64,9,int(&r-study::rules),0xc1f1df);++count;
+        button(detail_,name,0,0,430,82,9,int(&r-study::rules),0xc1f1df);
     }
-    (void)count;card("符号与单位",fields[0]);card("适用条件",fields[1]);card("例题",fields[2]);card("说明","数值与近似约定以题目给定为准。公式与中文解释为本资料库编写。");}
+    card("符号与单位",fields[0]);card("适用条件",fields[1]);card("例题",fields[2]);card("说明","数值与近似约定以题目给定为准。公式与中文解释为本资料库编写。");}
     else{card("原子信息",fields[0]);card("相对原子质量",fields[1]);card("电子排布",fields[2]);cloudCard(science::elements[id].orbitals);pagedCard("代表化合物与水中性质",fields[3],0);pagedCard("中学常见反应",fields[4],1);card("资料来源","基础数据：PubChem。\n标准原子量：CIAAW 2024。\n化合物：PubChem、ICSC与物质安全资料。\n中学反应：RSC、OpenStax等教学资料，中文说明由本库整理。逐项来源见项目 chemistry-sources.md。");}
     lv_obj_update_layout(detail_);lv_obj_scroll_to_y(detail_,0,LV_ANIM_OFF);
 }

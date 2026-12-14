@@ -91,6 +91,15 @@ int main(int argc,char **argv){
 #ifdef _MSC_VER
     _set_error_mode(_OUT_TO_STDERR);
 #endif
+    std::remove(study::book.path);
+    study::Clock c;c.reset(1000);c.last=0xffffff00;c.running=true;c.tick(744);assert(c.alarm&&!c.running);
+    for(auto &r:study::rules){
+        std::string v[4];for(int i=1;i<4&&r.names[i];i++)v[i]="2";
+        if(r.id==13&&r.names[1][0]=='n')v[1]="2";
+        auto out=study::solve(r,v);assert(out.find(" = ")!=std::string::npos);
+        v[0]=out.substr(out.rfind(" = ")+3);
+        for(int i=1;i<4&&r.names[i];i++){v[i].clear();auto got=study::solve(r,v);assert(got.find(" = ")!=std::string::npos);assert(std::abs(atof(got.substr(got.rfind(" = ")+3).c_str())-2)<0.00001);v[i]="2";}
+    }
     std::puts("Checking indexed library");
     std::array<uint16_t,science::cloudPixels+2> bitmap{};bitmap.front()=bitmap.back()=0xabcd;
     uint64_t fingerprints[4]{};
@@ -133,6 +142,7 @@ int main(int argc,char **argv){
     assert(click(screen,"下一题"));chemistry.back();assert(click(screen,"英语与化学错题本"));
     assert(click(screen,"复习今日错题"));panel.selected=panel.correct;panel.keys(4);assert(contains(screen,"回答正确"));
     chemistry.back();chemistry.back();chemistry.back();
+    study::Notebook replay;replay.load();assert(replay.items.size()==1&&replay.items[0].due==101);std::remove(study::book.path);
     checkTableDragging(chemistry);
     assert(click(screen,"右端"));capture("science-table-right");assert(lv_obj_get_scroll_x(chemistry.previewList())>0);
     assert(click(screen,"Cl"));assert(contains(screen,"35.45"));capture("science-chlorine");
