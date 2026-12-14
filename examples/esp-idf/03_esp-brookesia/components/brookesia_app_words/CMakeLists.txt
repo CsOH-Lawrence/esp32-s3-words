@@ -1,6 +1,7 @@
 idf_component_register(
     SRCS
         "words_app.cpp"
+        "music_app.cpp"
         "vocab_data.cpp"
         "vocab_store.cpp"
         "vocab_net.cpp"
