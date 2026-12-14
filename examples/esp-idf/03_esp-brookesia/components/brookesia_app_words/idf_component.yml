@@ -1,0 +1,5 @@
+version: "1.0.0"
+description: "Gaokao vocabulary trainer (spaced repetition, four quiz types, online word books, DeepSeek mnemonics, TTS pronunciation)"
+dependencies:
+  brookesia_core:
+    public: true

@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-29",
+  "resolution": [480, 480],
+  "stylesheet": "480_480/dark",
+  "requires_explicit_registration_before_phone_begin": true,
+  "columns": 3,
+  "rows": 3,
+  "apps_per_page": 9,
+  "minimum_pages": 1,
+  "old_default_image_pixels": 98,
+  "image_pixels": 106,
+  "cell_pixels": 136,
+  "label_font_pixels": 20,
+  "launcher_table_height_pixels": 424,
+  "indicator_height_pixels": 16,
+  "native_production_launcher_used": true,
+  "all_nine_icons_and_labels_within_bounds": true,
+  "all_nine_launch_callbacks_passed": true,
+  "lvgl_hit_testing_27_points_passed": true,
+  "tenth_app_auto_paging_passed": true,
+  "preview_note": "Actual production AppLauncher and AppLauncherIcon render with placeholder icon artwork and a minimal native core/event bridge; not a physical device screenshot. Existing app names are English.",
+  "on_device_layout_verified": false
+}

@@ -1,0 +1,5 @@
+version: "1.1.0"
+description: "Touch and onboard button controlled falling blocks app for the Brookesia phone desktop"
+dependencies:
+  brookesia_core:
+    public: true

@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-23",
+  "target": "ESP32-S3-Touch-AMOLED-2.16 / 480x480",
+  "baseline_commit": "225a62bff11b5d0a0b607873860d39485a9a9685",
+  "esp_idf": "5.5.5",
+  "lvgl": "9.4.0",
+  "rules_tests": "PASS: shapes, pause, ghost/drop, collisions, wall kicks, 1/4-line clear, score, top-out, seven-bag, 100 simulated games",
+  "button_tests": "PASS: debounce, repeat timing, one-shot rotation, pause/resume, opposing keys, tick wrap, game movement",
+  "desktop_build": "PASS: Windows ARM64 / MSVC /W4 /WX /MT",
+  "esp32_build": "PASS: full example compiled, linked and partition-size check passed",
+  "firmware_bytes": 2629936,
+  "example_app_partition_bytes": 4194304,
+  "firmware_sha256": "6c9910d42caa9151e65fe7dfcbcb2a0ae7400f6882559c12288ac2be726ea363",
+  "desktop_exe_sha256": "8a33314cad1974fff3b2f99084a69d2dd8debab3423e1028be9259fd16aedf89",
+  "flashed_to_device": true,
+  "tested_on_physical_device": true,
+  "factory_apps": "Desktop replaced with Blocks and Squareline with user approval; original overwritten sectors backed up locally",
+  "screenshot": "Windows preview rendering, not a physical device photo",
+  "package_contents": "Game component and PC preview; no SDK, original factory sources or firmware flashing bundle",
+  "physical_test_scope": "Boot, display/touch driver initialization, app registration, and GPIO input initialization logs only; physical screen and button gameplay not observed"
+}

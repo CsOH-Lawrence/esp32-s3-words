@@ -1,0 +1,1716 @@
+{
+  "sources": [
+    {
+      "id": "heavy_ruo2",
+      "title": "GESTIS: Ruthenium(IV) oxide",
+      "url": "https://gestis-database.dguv.de/data?name=531338",
+      "scope": "RuO2 在水中几乎不溶。"
+    },
+    {
+      "id": "heavy_rucl3",
+      "title": "Wiley Encyclopedia of Reagents: Ruthenium(III) chloride",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/047084289X.rr008.pub2",
+      "scope": "无水 α-RuCl3 难溶于水；晶型和水合态须区分。"
+    },
+    {
+      "id": "heavy_rh2o3",
+      "title": "FUJIFILM Wako: Rhodium(III) oxide SDS",
+      "url": "https://labchem-wako.fujifilm.com/sds/W01W0118-0042JGHEEN.pdf",
+      "scope": "Rh2O3 在水中几乎不溶。"
+    },
+    {
+      "id": "heavy_rhcl3",
+      "title": "ICSC 0746: Rhodium trichloride trihydrate",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0746.htm",
+      "scope": "RhCl3*3H2O 可溶于水；不能外推到无水氯化铑。"
+    },
+    {
+      "id": "heavy_pdo",
+      "title": "CDH: Palladium(II) oxide specification",
+      "url": "https://www.cdhfinechemical.com/images/product/specs/50_1821730653_PALLADIUM%28II%29OXIDE_CASNO-1314-08-5_183465.pdf",
+      "scope": "PdO 化学式和不溶于水。"
+    },
+    {
+      "id": "heavy_k2pdcl4",
+      "title": "Hindustan Platinum: Precious metal salts and solutions",
+      "url": "https://hindustanplatinum.com/wp-content/uploads/2025/05/HP-CC-brochure-vMay2025-1.pdf",
+      "scope": "钯化合物表中 K2PdCl4 的水溶性。"
+    },
+    {
+      "id": "heavy_silver",
+      "title": "WHO CICAD 44: Silver and silver compounds",
+      "url": "https://www.inchem.org/documents/cicads/cicads/cicad44.htm",
+      "scope": "表 1：AgNO3 在水中高度可溶，AgCl 在水中溶解度很低。"
+    },
+    {
+      "id": "heavy_cds",
+      "title": "ICSC 0404: Cadmium sulfide",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0404.htm",
+      "scope": "CdS 在水中不溶。"
+    },
+    {
+      "id": "heavy_cdcl2",
+      "title": "ICSC 0116: Cadmium chloride",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0116.htm",
+      "scope": "CdCl2 水溶性为 good。"
+    },
+    {
+      "id": "heavy_in2o3",
+      "title": "Thermo Fisher: Indium(III) oxide SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA36386~~PDF~~MTR~~AUSD~~EN~~2022-11-18+23%3A55%3A44~~Indium%28III)",
+      "scope": "In2O3 水溶性低。"
+    },
+    {
+      "id": "heavy_incl3",
+      "title": "Thermo Fisher: Indium(III) chloride anhydrous",
+      "url": "https://www.thermofisher.com/order/catalog/product/jp/ja/L18758.06",
+      "scope": "无水 InCl3 可溶于水。"
+    },
+    {
+      "id": "heavy_tin",
+      "title": "WHO CICAD 65: Tin and inorganic tin compounds",
+      "url": "https://www.inchem.org/documents/cicads/cicads/cicad65.htm",
+      "scope": "表 3：SnO2 不溶于水，SnCl2 可溶于水。"
+    },
+    {
+      "id": "heavy_tin_hydrolysis",
+      "title": "WHO EHC 15: Tin and organotin compounds",
+      "url": "https://inchem.org/documents/ehc/ehc/ehc015.htm",
+      "scope": "SnCl2 溶液稀释时水解，可形成碱式盐。"
+    },
+    {
+      "id": "heavy_sb2o3",
+      "title": "ICSC 0012: Antimony trioxide",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0012.htm",
+      "scope": "Sb2O3 在 22.2 摄氏度水中溶解度很低，归为难溶。"
+    },
+    {
+      "id": "heavy_sbcl3",
+      "title": "UK PID: Antimony(III) trichloride",
+      "url": "https://www.inchem.org/documents/ukpids/ukpids/ukpid35.htm",
+      "scope": "SbCl3 遇水发生反应，产生氯化氢。"
+    },
+    {
+      "id": "heavy_teo2",
+      "title": "Thermo Fisher: Tellurium(IV) oxide SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA87813~~PDF~~MTR~~CGV4~~EN~~2025-09-06+04%3A39%3A18~~Tellurium%28IV)",
+      "scope": "TeO2 不溶于水。"
+    },
+    {
+      "id": "heavy_telluric",
+      "title": "Thermo Fisher: Telluric acid dihydrate SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/results.aspx?LANGUAGE=d__EN&PLANT=d__ALF&SKU=ALFAA14197&SUBFORMAT=d__CGV4&page=NewSearch",
+      "scope": "H2TeO4*2H2O，即 H6TeO6，可溶于水。"
+    },
+    {
+      "id": "heavy_ki",
+      "title": "USDA: Potassium iodide technical evaluation",
+      "url": "https://ams.prod.usda.gov/sites/default/files/media/Potassium%20Iodide%20TR%202011.pdf",
+      "scope": "KI 在 20 摄氏度的水溶解度支持易溶分类。"
+    },
+    {
+      "id": "heavy_kio3",
+      "title": "Fluka/Solstice: Potassium iodate 215929",
+      "url": "https://lab.solstice.com/shop/potassium-iodate-215929",
+      "scope": "KIO3 在 25 摄氏度水中可溶。"
+    },
+    {
+      "id": "heavy_xef2",
+      "title": "RSC Education: Chemistry of the noble gases",
+      "url": "https://edu.rsc.org/download?ac=135029",
+      "scope": "XeF2 在水中缓慢水解，在碱性条件下加快；XeF4 也水解。"
+    },
+    {
+      "id": "heavy_xef4",
+      "title": "Science: Xenon tetrafluoride reaction with aqueous solutions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17812981/",
+      "scope": "原始研究：XeF4 与水反应，产生氙、氧和含氙氧化物等。"
+    },
+    {
+      "id": "heavy_cscl",
+      "title": "Chem-Impex: Cesium chloride",
+      "url": "https://www.chemimpex.com/products/00444",
+      "scope": "CsCl 的高水溶性。"
+    },
+    {
+      "id": "heavy_csno3",
+      "title": "Alfa Aesar: Biochemicals brochure, cesium nitrate 12884",
+      "url": "https://documents.thermofisher.com/TFS-Assets/LCD/brochures/alfa-aesar-biochemicals-brochure.pdf",
+      "scope": "CsNO3 可溶于约五倍冷水，支持易溶分类。"
+    },
+    {
+      "id": "heavy_baso4",
+      "title": "ICSC 0827: Barium sulfate",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0827.htm",
+      "scope": "BaSO4 不溶于水，归为难溶。"
+    },
+    {
+      "id": "heavy_bacl2",
+      "title": "ICSC 0614: Barium chloride",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0614.htm",
+      "scope": "BaCl2 的水溶解度支持易溶分类。"
+    },
+    {
+      "id": "heavy_la2o3",
+      "title": "Technopharm: Lanthanum oxide SDS",
+      "url": "https://www.technopharmchem.com/application/uploads/files/1560001975_LANTHANUM_OXIDE.pdf",
+      "scope": "La2O3 本身不溶并会与水反应；不按单纯溶解处理。"
+    },
+    {
+      "id": "heavy_lacl3",
+      "title": "Oxford Lab Fine Chem: Lanthanum chloride heptahydrate",
+      "url": "https://www.oxfordlabfinechem.com/product-details.php?id=1493&name=LANTHANUM-CHLORIDE-Heptahydrate-99-AR",
+      "scope": "LaCl3*7H2O 的化学式和水溶性。"
+    },
+    {
+      "id": "heavy_ceo2",
+      "title": "US EPA IRIS: Cerium oxide toxicological review",
+      "url": "https://cfpub.epa.gov/ncea/iris/iris_documents/documents/toxreviews/1018tr.pdf",
+      "scope": "表 2-1：CeO2 在水中不溶。"
+    },
+    {
+      "id": "heavy_cenitrate",
+      "title": "Glentham: Cerium(III) nitrate hexahydrate GK5085",
+      "url": "https://www.glentham.com/en/products/product/GK5085/",
+      "scope": "Ce(NO3)3*6H2O 的水溶液检验支持可溶分类。"
+    },
+    {
+      "id": "heavy_pr6o11",
+      "title": "Reade: Praseodymium(III,IV) oxide",
+      "url": "https://reade.com/product/praseodymiumiii-iv-oxide-pr6o11/?from=37",
+      "scope": "Pr6O11 在水中不溶。"
+    },
+    {
+      "id": "heavy_prcl3",
+      "title": "Jining Maikerui: Praseodymium chloride",
+      "url": "https://en.jnmkr.com/productview?edit_id=20",
+      "scope": "PrCl3*6H2O 的化学式和易溶于水性质。"
+    },
+    {
+      "id": "heavy_nd2o3",
+      "title": "Loba Chemie: Neodymium oxide",
+      "url": "https://www.lobachemie.com/Metallic-Salts-Metal-Salts-04825/NEODYMIUM-OXIDE-CASNO-1313-97-9.aspx",
+      "scope": "Nd2O3 在水中不溶。"
+    },
+    {
+      "id": "heavy_ndcl3",
+      "title": "Thermo Fisher: Neodymium(III) chloride SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/results.aspx?LANGUAGE=d__EN&PLANT=d__ALF&SKU=ALFAA18680&SUBFORMAT=d__CGV4&page=NewSearch",
+      "scope": "NdCl3 的水溶解度很高，所列测定温度为 13 摄氏度。"
+    },
+    {
+      "id": "heavy_sm2o3",
+      "title": "HiMedia: Samarium(III) oxide",
+      "url": "https://www.himedialabs.com/us/rm1467-samarium-iii-oxide.html",
+      "scope": "Sm2O3 在水中高度难溶。"
+    },
+    {
+      "id": "heavy_smcl3",
+      "title": "PubChem: Samarium chloride",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Samarium-chloride",
+      "scope": "物性描述明确说明六水合氯化钐可溶于水。"
+    },
+    {
+      "id": "heavy_eu2o3",
+      "title": "Green Earth Chemicals: Europium oxide",
+      "url": "https://www.greenearthchem.com/product/europium-oxide",
+      "scope": "Eu2O3 在水中不溶。"
+    },
+    {
+      "id": "heavy_eucl3",
+      "title": "Fisher Scientific: Europium(III) chloride hexahydrate SDS",
+      "url": "https://www.fishersci.ca/store/msds?countryCode=CA&language=en&partNumber=AC193010250&productDescription=europium-iii-chloride-hexahydrate-99-99-trace-metal-basis-thermo-scientific",
+      "scope": "EuCl3*6H2O 可溶于水。"
+    },
+    {
+      "id": "heavy_gd2o3",
+      "title": "ESPI: Gadolinium oxide SDS, UCSB copy",
+      "url": "https://wiki.nanofab.ucsb.edu/w/images/6/6f/Gadolinium_Oxide_MSDS.pdf",
+      "scope": "Gd2O3 在水中不溶。"
+    },
+    {
+      "id": "heavy_gdcl3",
+      "title": "Stanford Materials: Gadolinium(III) chloride hydrate",
+      "url": "https://www.stanfordmaterials.com/1150-gadolinium-iii-chloride-hydrate.html",
+      "scope": "GdCl3*6H2O 的化学式和可溶于水性质。"
+    },
+    {
+      "id": "heavy_tb4o7",
+      "title": "GES Materials: Terbium oxide",
+      "url": "https://gesmaterials.com/product/terbium-oxide-tb4o7/",
+      "scope": "Tb4O7 在水中不溶。"
+    },
+    {
+      "id": "heavy_tbcl3",
+      "title": "Fisher Scientific: Terbium(III) chloride SDS",
+      "url": "https://www.fishersci.com/store/msds?countryCode=US&language=en&partNumber=AA3579803&productDescription=TERB+III+CHLORIDE+1G&vendorId=VN00024248",
+      "scope": "TbCl3 化学式与水溶性。"
+    },
+    {
+      "id": "heavy_dy2o3",
+      "title": "Western Minmetals: Dysprosium oxide",
+      "url": "https://www.matltech.com/dysprosium-oxide-product/",
+      "scope": "Dy2O3 在水中不溶。"
+    },
+    {
+      "id": "heavy_dycl3",
+      "title": "Thermo Fisher: Dysprosium(III) chloride SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA35692~~PDF~~MTR~~CGV4~~EN~~2026-01-02+17%3A12%3A40~~Dysprosium%28III)",
+      "scope": "DyCl3 可溶于水。"
+    },
+    {
+      "id": "heavy_ho2o3",
+      "title": "Thermo Fisher: Holmium(III) oxide SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA36357~~PDF~~MTR~~CGV4~~EN~~2025-09-13+07%3A54%3A58~~Holmium%28III)",
+      "scope": "Ho2O3 水溶性低。"
+    },
+    {
+      "id": "heavy_hocl3",
+      "title": "Stanford Materials: Holmium chloride",
+      "url": "https://www.stanfordmaterials.com/1531-holmium-chloride.html",
+      "scope": "HoCl3*6H2O 化学式和可溶于水性质。"
+    },
+    {
+      "id": "heavy_er2o3",
+      "title": "ProChem: Erbium oxide",
+      "url": "https://prochemonline.com/product/erbiumoxide-1728/",
+      "scope": "Er2O3 化学式和不溶于水性质。"
+    },
+    {
+      "id": "heavy_ercl3",
+      "title": "Edgetech Industries: Erbium chloride",
+      "url": "https://www.edge-techind.com/Products/Rare-Earth-Elements/Erbium/Erbium-Chloride-312-1.html",
+      "scope": "ErCl3 可溶于水。"
+    },
+    {
+      "id": "heavy_tm2o3",
+      "title": "Mosinter: Thulium oxide",
+      "url": "https://www.mosintergroup.com/products/rare-earth/thulium-oxide-12036-44-1.html",
+      "scope": "Tm2O3 在水中不溶。"
+    },
+    {
+      "id": "heavy_tmcl3",
+      "title": "VIMATERIAL: Thulium chloride",
+      "url": "https://vimaterial.de/en/product/thulium-chloride/",
+      "scope": "TmCl3 的化学式和可溶于水性质。"
+    },
+    {
+      "id": "heavy_yb2o3",
+      "title": "Nanoshel: Ytterbium oxide",
+      "url": "https://www.nanoshel.com/product/ytterbium-oxide-nanoparticles",
+      "scope": "Yb2O3 在水中不溶。"
+    },
+    {
+      "id": "heavy_ybcl3",
+      "title": "CDH: Ytterbium chloride hexahydrate specification",
+      "url": "https://www.cdhfinechemical.com/images/product/specs/113_196160526_YTTERBIUMCHLORIDE_CASNO-10035-01-5_RE3330.pdf",
+      "scope": "YbCl3*6H2O 可溶于水。"
+    },
+    {
+      "id": "heavy_lu2o3",
+      "title": "Western Minmetals: Lutetium oxide",
+      "url": "https://www.matltech.com/lutetium-oxide-product/",
+      "scope": "Lu2O3 在水中不溶。"
+    },
+    {
+      "id": "heavy_lucl3",
+      "title": "CDH: Lutetium(III) chloride specification",
+      "url": "https://www.cdhfinechemical.com/images/product/specs/81_1288465213_lutetiumiiichloride_casno-15230-79-2_re1835.pdf",
+      "scope": "LuCl3*6H2O 的化学式和可溶于水性质。"
+    },
+    {
+      "id": "heavy_hfo2",
+      "title": "Nanoshel: Hafnium oxide powder",
+      "url": "https://www.nanoshel.com/product/hafnium-oxide-powder",
+      "scope": "HfO2 化学式和不溶于水性质。"
+    },
+    {
+      "id": "heavy_hfcl4",
+      "title": "Thermo Fisher: Hafnium(IV) chloride SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA11834~~PDF~~MTR~~CGV4~~EN~~2026-01-02+14%3A36%3A48~~Hafnium%28IV)",
+      "scope": "HfCl4 与水反应，不宜按普通溶解分类。"
+    },
+    {
+      "id": "heavy_ta2o5",
+      "title": "Thermo Fisher: Tantalum(V) oxide SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/results.aspx?LANGUAGE=d__EN&PLANT=d__ALF&SKU=ALFAA73118&SUBFORMAT=d__CGV4&page=NewSearch",
+      "scope": "Ta2O5 在水中不溶。"
+    },
+    {
+      "id": "heavy_tacl5",
+      "title": "ProChem: Tantalum(V) chloride",
+      "url": "https://prochemonline.com/product/tantalumvchloride-3403/",
+      "scope": "TaCl5 的化学式及与水反应性质。"
+    },
+    {
+      "id": "heavy_wo3",
+      "title": "NIST SRM 2430 SDS",
+      "url": "https://tsapps.nist.gov/srmext/msds/2430-MSDS.pdf",
+      "scope": "物性表独立列出的 WO3 在水中不溶。"
+    },
+    {
+      "id": "heavy_na2wo4",
+      "title": "CDC NIOSH: Sampling and analysis of soluble metal compounds",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/docs/2003-154/pdfs/chapter-m.pdf",
+      "scope": "钨化合物章节：钨酸钠可溶于冷水与热水。"
+    },
+    {
+      "id": "heavy_reo2",
+      "title": "AAA Molybdenum: Rhenium dioxide specification",
+      "url": "https://www.aaamolybdenum.com/pdf/Rhenium-Dioxide_%28ReO2%29.pdf",
+      "scope": "ReO2 在水中不溶。"
+    },
+    {
+      "id": "heavy_nh4reo4",
+      "title": "TCI: Ammonium perrhenate(VII) A3620",
+      "url": "https://www.tcichemicals.com/IN/en/p/A3620",
+      "scope": "NH4ReO4 在 20 摄氏度水中可溶。"
+    },
+    {
+      "id": "heavy_pgm",
+      "title": "International Platinum Group Metals Association: Physical and chemical properties",
+      "url": "https://ipa-news.de/assets/pdfs/guidance/chapter-2-pgm-guide.pdf",
+      "scope": "表 2-1：OsO2 难溶；IrO2 水溶性极低；无水 IrCl3 难溶而水合物不同。"
+    },
+    {
+      "id": "heavy_oso4",
+      "title": "ICSC 0528: Osmium tetroxide",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0528.htm",
+      "scope": "OsO4 在 25 摄氏度水中可溶。"
+    },
+    {
+      "id": "heavy_ptcl2",
+      "title": "Nanochemazone: Platinum dichloride",
+      "url": "https://www.nanochemazone.com/product/platinum-dichloride-powder/",
+      "scope": "PtCl2 不溶于水。"
+    },
+    {
+      "id": "heavy_k2ptcl4",
+      "title": "Johnson Matthey: Potassium tetrachloroplatinate",
+      "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-chemicals-and-catalysts/potassium-tetrachloroplatinate",
+      "scope": "K2PtCl4 化学式和水溶性；这里只作可溶的定性记录。"
+    },
+    {
+      "id": "heavy_aucl3",
+      "title": "Fisher Scientific: Gold(III) chloride SDS",
+      "url": "https://www.fishersci.com/store/msds?countryCode=US&language=en&partNumber=AA1216303&productDescription=GOLD+III+CHLORIDE+1G&vendorId=VN00024248",
+      "scope": "AuCl3 可溶于水。"
+    },
+    {
+      "id": "heavy_aucl3_hydrolysis",
+      "title": "PGM Catalysis: Gold(III) chloride",
+      "url": "https://www.pgmcatalysis.com/products/13453-07-1/",
+      "scope": "AuCl3 在水中可溶并会水解。"
+    },
+    {
+      "id": "heavy_haucl4",
+      "title": "Thermo Fisher: Hydrogen tetrachloroaurate(III) trihydrate SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA36400~~PDF~~MTR~~CGV4~~EN~~2025-09-12+01%3A21%3A09~~Hydrogen+tetrachloroaurate%28III)",
+      "scope": "HAuCl4*3H2O 可溶于水。"
+    },
+    {
+      "id": "heavy_hgo",
+      "title": "ICSC 0981: Mercuric oxide",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0981.htm",
+      "scope": "HgO 在 20 摄氏度水中溶解度很低。"
+    },
+    {
+      "id": "heavy_hgcl2",
+      "title": "ICSC 0979: Mercuric chloride",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0979.htm",
+      "scope": "HgCl2 在 20 摄氏度水中可溶。"
+    },
+    {
+      "id": "heavy_thallium",
+      "title": "WHO HSG 102: Thallium and thallium compounds",
+      "url": "https://www.inchem.org/documents/hsg/hsg/hsg102.htm",
+      "scope": "表 1：TlCl 在 15.5 摄氏度为 2.9 g/L，Tl2SO4 在 20 摄氏度为 48.7 g/L。"
+    },
+    {
+      "id": "heavy_pbo",
+      "title": "ICSC 0288: Lead(II) oxide",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0288.htm",
+      "scope": "PbO 在水中不溶。"
+    },
+    {
+      "id": "heavy_pbso4",
+      "title": "Scharlab: Lead(II) sulfate",
+      "url": "https://www.scharlab.com/in/en/chemicals/inorganic-reagents/lead_ii_sulfate_essentq_r_8190",
+      "scope": "PbSO4 在 20 摄氏度水中溶解度很低。"
+    },
+    {
+      "id": "heavy_bismuth",
+      "title": "UK PID: Bismuth",
+      "url": "https://inchem.org/documents/ukpids/ukpids/ukpid49.htm",
+      "scope": "表 1：氧化铋在冷水中难溶；氯化铋与水形成难溶氯氧化铋。"
+    },
+    {
+      "id": "heavy_bi_isotope",
+      "title": "Royal Society of Chemistry: Bismuth",
+      "url": "https://periodic-table.rsc.org/element/83/bismuth",
+      "scope": "天然 Bi-209 具有极长但有限的半衰期，因此铋不是严格意义的稳定元素。"
+    },
+    {
+      "id": "heavy_tho2",
+      "title": "ATSDR: Toxicological profile for thorium",
+      "url": "https://www.atsdr.cdc.gov/toxprofiles/tp147.pdf",
+      "scope": "第 4 章：ThO2 是水中难溶的钍化合物。"
+    },
+    {
+      "id": "heavy_uo2",
+      "title": "CDC NIOSH: Sampling and analysis of soluble metal compounds",
+      "url": "https://www.cdc.gov/niosh/docs/2014-151/pdfs/chapters/chapter-sm.pdf",
+      "scope": "铀化合物章节：UO2 不溶于冷水或热水。"
+    }
+  ],
+  "compounds": [
+    {
+      "formula": "RuO2",
+      "name": "二氧化钌",
+      "elements": [
+        8,
+        44
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中几乎不溶。",
+      "source_ids": [
+        "heavy_ruo2"
+      ]
+    },
+    {
+      "formula": "RuCl3",
+      "name": "三氯化钌（无水α型）",
+      "elements": [
+        17,
+        44
+      ],
+      "solubility": "难溶",
+      "note": "拓展：指无水α型；水合物与其他晶型性质不同。",
+      "source_ids": [
+        "heavy_rucl3"
+      ]
+    },
+    {
+      "formula": "Rh2O3",
+      "name": "三氧化二铑",
+      "elements": [
+        8,
+        45
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中几乎不溶。",
+      "source_ids": [
+        "heavy_rh2o3"
+      ]
+    },
+    {
+      "formula": "RhCl3*3H2O",
+      "name": "三水合三氯化铑",
+      "elements": [
+        1,
+        8,
+        17,
+        45
+      ],
+      "solubility": "可溶",
+      "note": "拓展：此处明确指三水合物；无水氯化铑不能沿用此标签。",
+      "source_ids": [
+        "heavy_rhcl3"
+      ]
+    },
+    {
+      "formula": "PdO",
+      "name": "氧化钯",
+      "elements": [
+        8,
+        46
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_pdo"
+      ]
+    },
+    {
+      "formula": "K2PdCl4",
+      "name": "四氯合钯酸钾",
+      "elements": [
+        17,
+        19,
+        46
+      ],
+      "solubility": "可溶",
+      "note": "拓展：含钯的配合物盐，可溶于水。",
+      "source_ids": [
+        "heavy_k2pdcl4"
+      ]
+    },
+    {
+      "formula": "AgNO3",
+      "name": "硝酸银",
+      "elements": [
+        7,
+        8,
+        47
+      ],
+      "solubility": "易溶",
+      "note": "常温水中易溶；常用于氯离子的检验。",
+      "source_ids": [
+        "heavy_silver"
+      ]
+    },
+    {
+      "formula": "AgCl",
+      "name": "氯化银",
+      "elements": [
+        17,
+        47
+      ],
+      "solubility": "难溶",
+      "note": "常温水中难溶，通常以白色沉淀出现。",
+      "source_ids": [
+        "heavy_silver"
+      ]
+    },
+    {
+      "formula": "CdS",
+      "name": "硫化镉",
+      "elements": [
+        16,
+        48
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_cds"
+      ]
+    },
+    {
+      "formula": "CdCl2",
+      "name": "氯化镉",
+      "elements": [
+        17,
+        48
+      ],
+      "solubility": "易溶",
+      "note": "拓展：常温水中易溶。",
+      "source_ids": [
+        "heavy_cdcl2"
+      ]
+    },
+    {
+      "formula": "In2O3",
+      "name": "三氧化二铟",
+      "elements": [
+        8,
+        49
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_in2o3"
+      ]
+    },
+    {
+      "formula": "InCl3",
+      "name": "三氯化铟",
+      "elements": [
+        17,
+        49
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水，易吸湿。",
+      "source_ids": [
+        "heavy_incl3"
+      ]
+    },
+    {
+      "formula": "SnO2",
+      "name": "二氧化锡",
+      "elements": [
+        8,
+        50
+      ],
+      "solubility": "难溶",
+      "note": "常温水中难溶。",
+      "source_ids": [
+        "heavy_tin"
+      ]
+    },
+    {
+      "formula": "SnCl2",
+      "name": "氯化亚锡",
+      "elements": [
+        17,
+        50
+      ],
+      "solubility": "水解",
+      "note": "可先溶于少量水；加大量水稀释会水解而变浑浊。",
+      "source_ids": [
+        "heavy_tin",
+        "heavy_tin_hydrolysis"
+      ]
+    },
+    {
+      "formula": "Sb2O3",
+      "name": "三氧化二锑",
+      "elements": [
+        8,
+        51
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中溶解量很小。",
+      "source_ids": [
+        "heavy_sb2o3"
+      ]
+    },
+    {
+      "formula": "SbCl3",
+      "name": "三氯化锑",
+      "elements": [
+        17,
+        51
+      ],
+      "solubility": "水解",
+      "note": "拓展：遇水发生水解，不宜只标作易溶盐。",
+      "source_ids": [
+        "heavy_sbcl3"
+      ]
+    },
+    {
+      "formula": "TeO2",
+      "name": "二氧化碲",
+      "elements": [
+        8,
+        52
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_teo2"
+      ]
+    },
+    {
+      "formula": "H6TeO6",
+      "name": "正碲酸",
+      "elements": [
+        1,
+        8,
+        52
+      ],
+      "solubility": "可溶",
+      "note": "拓展：也可写作 H2TeO4*2H2O，可溶于水。",
+      "source_ids": [
+        "heavy_telluric"
+      ]
+    },
+    {
+      "formula": "KI",
+      "name": "碘化钾",
+      "elements": [
+        19,
+        53
+      ],
+      "solubility": "易溶",
+      "note": "常温水中易溶。",
+      "source_ids": [
+        "heavy_ki"
+      ]
+    },
+    {
+      "formula": "KIO3",
+      "name": "碘酸钾",
+      "elements": [
+        8,
+        19,
+        53
+      ],
+      "solubility": "可溶",
+      "note": "常温水中可溶；溶解性低于碘化钾。",
+      "source_ids": [
+        "heavy_kio3"
+      ]
+    },
+    {
+      "formula": "XeF2",
+      "name": "二氟化氙",
+      "elements": [
+        9,
+        54
+      ],
+      "solubility": "水解",
+      "note": "拓展：能进入水溶液，但会缓慢水解；碱性条件下加快。",
+      "source_ids": [
+        "heavy_xef2"
+      ]
+    },
+    {
+      "formula": "XeF4",
+      "name": "四氟化氙",
+      "elements": [
+        9,
+        54
+      ],
+      "solubility": "水解",
+      "note": "拓展：与水反应并分解，不能当作普通易溶盐。",
+      "source_ids": [
+        "heavy_xef4"
+      ]
+    },
+    {
+      "formula": "CsCl",
+      "name": "氯化铯",
+      "elements": [
+        17,
+        55
+      ],
+      "solubility": "易溶",
+      "note": "拓展：常温水中易溶。",
+      "source_ids": [
+        "heavy_cscl"
+      ]
+    },
+    {
+      "formula": "CsNO3",
+      "name": "硝酸铯",
+      "elements": [
+        7,
+        8,
+        55
+      ],
+      "solubility": "易溶",
+      "note": "拓展：冷水中已有较高溶解性。",
+      "source_ids": [
+        "heavy_csno3"
+      ]
+    },
+    {
+      "formula": "BaSO4",
+      "name": "硫酸钡",
+      "elements": [
+        8,
+        16,
+        56
+      ],
+      "solubility": "难溶",
+      "note": "常温水中难溶，通常以白色沉淀出现。",
+      "source_ids": [
+        "heavy_baso4"
+      ]
+    },
+    {
+      "formula": "BaCl2",
+      "name": "氯化钡",
+      "elements": [
+        17,
+        56
+      ],
+      "solubility": "易溶",
+      "note": "常温水中易溶；常用于硫酸根的检验。",
+      "source_ids": [
+        "heavy_bacl2"
+      ]
+    },
+    {
+      "formula": "La2O3",
+      "name": "氧化镧",
+      "elements": [
+        8,
+        57
+      ],
+      "solubility": "与水反应",
+      "note": "拓展：本身难溶，但会与水发生水合反应。",
+      "source_ids": [
+        "heavy_la2o3"
+      ]
+    },
+    {
+      "formula": "LaCl3*7H2O",
+      "name": "七水合氯化镧",
+      "elements": [
+        1,
+        8,
+        17,
+        57
+      ],
+      "solubility": "可溶",
+      "note": "拓展：常见水合氯化镧的一种，可溶于水。",
+      "source_ids": [
+        "heavy_lacl3"
+      ]
+    },
+    {
+      "formula": "CeO2",
+      "name": "二氧化铈",
+      "elements": [
+        8,
+        58
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_ceo2"
+      ]
+    },
+    {
+      "formula": "Ce(NO3)3*6H2O",
+      "name": "六水合硝酸铈",
+      "elements": [
+        1,
+        7,
+        8,
+        58
+      ],
+      "solubility": "可溶",
+      "note": "拓展：此处为铈(III)盐，可溶于水。",
+      "source_ids": [
+        "heavy_cenitrate"
+      ]
+    },
+    {
+      "formula": "Pr6O11",
+      "name": "十一氧化六镨",
+      "elements": [
+        8,
+        59
+      ],
+      "solubility": "难溶",
+      "note": "拓展：含不同氧化态镨的氧化物，常温水中难溶。",
+      "source_ids": [
+        "heavy_pr6o11"
+      ]
+    },
+    {
+      "formula": "PrCl3*6H2O",
+      "name": "六水合氯化镨",
+      "elements": [
+        1,
+        8,
+        17,
+        59
+      ],
+      "solubility": "易溶",
+      "note": "拓展：可溶于水并容易吸湿。",
+      "source_ids": [
+        "heavy_prcl3"
+      ]
+    },
+    {
+      "formula": "Nd2O3",
+      "name": "氧化钕",
+      "elements": [
+        8,
+        60
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_nd2o3"
+      ]
+    },
+    {
+      "formula": "NdCl3",
+      "name": "氯化钕",
+      "elements": [
+        17,
+        60
+      ],
+      "solubility": "易溶",
+      "note": "拓展：水中溶解性高；具体溶解度随温度变化。",
+      "source_ids": [
+        "heavy_ndcl3"
+      ]
+    },
+    {
+      "formula": "Sm2O3",
+      "name": "氧化钐",
+      "elements": [
+        8,
+        62
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_sm2o3"
+      ]
+    },
+    {
+      "formula": "SmCl3*6H2O",
+      "name": "六水合氯化钐",
+      "elements": [
+        1,
+        8,
+        17,
+        62
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水，易吸湿。",
+      "source_ids": [
+        "heavy_smcl3"
+      ]
+    },
+    {
+      "formula": "Eu2O3",
+      "name": "氧化铕",
+      "elements": [
+        8,
+        63
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_eu2o3"
+      ]
+    },
+    {
+      "formula": "EuCl3*6H2O",
+      "name": "六水合氯化铕",
+      "elements": [
+        1,
+        8,
+        17,
+        63
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的铕(III)盐。",
+      "source_ids": [
+        "heavy_eucl3"
+      ]
+    },
+    {
+      "formula": "Gd2O3",
+      "name": "氧化钆",
+      "elements": [
+        8,
+        64
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_gd2o3"
+      ]
+    },
+    {
+      "formula": "GdCl3*6H2O",
+      "name": "六水合氯化钆",
+      "elements": [
+        1,
+        8,
+        17,
+        64
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水，易吸湿。",
+      "source_ids": [
+        "heavy_gdcl3"
+      ]
+    },
+    {
+      "formula": "Tb4O7",
+      "name": "七氧化四铽",
+      "elements": [
+        8,
+        65
+      ],
+      "solubility": "难溶",
+      "note": "拓展：含不同氧化态铽的氧化物，水中难溶。",
+      "source_ids": [
+        "heavy_tb4o7"
+      ]
+    },
+    {
+      "formula": "TbCl3",
+      "name": "氯化铽",
+      "elements": [
+        17,
+        65
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的铽(III)盐。",
+      "source_ids": [
+        "heavy_tbcl3"
+      ]
+    },
+    {
+      "formula": "Dy2O3",
+      "name": "氧化镝",
+      "elements": [
+        8,
+        66
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_dy2o3"
+      ]
+    },
+    {
+      "formula": "DyCl3",
+      "name": "氯化镝",
+      "elements": [
+        17,
+        66
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的镝(III)盐。",
+      "source_ids": [
+        "heavy_dycl3"
+      ]
+    },
+    {
+      "formula": "Ho2O3",
+      "name": "氧化钬",
+      "elements": [
+        8,
+        67
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中溶解量很小。",
+      "source_ids": [
+        "heavy_ho2o3"
+      ]
+    },
+    {
+      "formula": "HoCl3*6H2O",
+      "name": "六水合氯化钬",
+      "elements": [
+        1,
+        8,
+        17,
+        67
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的钬(III)盐。",
+      "source_ids": [
+        "heavy_hocl3"
+      ]
+    },
+    {
+      "formula": "Er2O3",
+      "name": "氧化铒",
+      "elements": [
+        8,
+        68
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_er2o3"
+      ]
+    },
+    {
+      "formula": "ErCl3",
+      "name": "氯化铒",
+      "elements": [
+        17,
+        68
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的铒(III)盐。",
+      "source_ids": [
+        "heavy_ercl3"
+      ]
+    },
+    {
+      "formula": "Tm2O3",
+      "name": "氧化铥",
+      "elements": [
+        8,
+        69
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_tm2o3"
+      ]
+    },
+    {
+      "formula": "TmCl3",
+      "name": "氯化铥",
+      "elements": [
+        17,
+        69
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的铥(III)盐。",
+      "source_ids": [
+        "heavy_tmcl3"
+      ]
+    },
+    {
+      "formula": "Yb2O3",
+      "name": "氧化镱",
+      "elements": [
+        8,
+        70
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_yb2o3"
+      ]
+    },
+    {
+      "formula": "YbCl3*6H2O",
+      "name": "六水合氯化镱",
+      "elements": [
+        1,
+        8,
+        17,
+        70
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的镱(III)盐。",
+      "source_ids": [
+        "heavy_ybcl3"
+      ]
+    },
+    {
+      "formula": "Lu2O3",
+      "name": "氧化镥",
+      "elements": [
+        8,
+        71
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_lu2o3"
+      ]
+    },
+    {
+      "formula": "LuCl3*6H2O",
+      "name": "六水合氯化镥",
+      "elements": [
+        1,
+        8,
+        17,
+        71
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的镥(III)盐。",
+      "source_ids": [
+        "heavy_lucl3"
+      ]
+    },
+    {
+      "formula": "HfO2",
+      "name": "二氧化铪",
+      "elements": [
+        8,
+        72
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_hfo2"
+      ]
+    },
+    {
+      "formula": "HfCl4",
+      "name": "四氯化铪",
+      "elements": [
+        17,
+        72
+      ],
+      "solubility": "水解",
+      "note": "拓展：与水反应，不宜当作普通可溶盐。",
+      "source_ids": [
+        "heavy_hfcl4"
+      ]
+    },
+    {
+      "formula": "Ta2O5",
+      "name": "五氧化二钽",
+      "elements": [
+        8,
+        73
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_ta2o5"
+      ]
+    },
+    {
+      "formula": "TaCl5",
+      "name": "五氯化钽",
+      "elements": [
+        17,
+        73
+      ],
+      "solubility": "水解",
+      "note": "拓展：遇水发生反应，不能用单纯溶解描述。",
+      "source_ids": [
+        "heavy_tacl5"
+      ]
+    },
+    {
+      "formula": "WO3",
+      "name": "三氧化钨",
+      "elements": [
+        8,
+        74
+      ],
+      "solubility": "难溶",
+      "note": "拓展：冷水中难溶。",
+      "source_ids": [
+        "heavy_wo3"
+      ]
+    },
+    {
+      "formula": "Na2WO4",
+      "name": "钨酸钠",
+      "elements": [
+        8,
+        11,
+        74
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于冷水和热水。",
+      "source_ids": [
+        "heavy_na2wo4"
+      ]
+    },
+    {
+      "formula": "ReO2",
+      "name": "二氧化铼",
+      "elements": [
+        8,
+        75
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_reo2"
+      ]
+    },
+    {
+      "formula": "NH4ReO4",
+      "name": "高铼酸铵",
+      "elements": [
+        1,
+        7,
+        8,
+        75
+      ],
+      "solubility": "可溶",
+      "note": "拓展：常温水中可溶。",
+      "source_ids": [
+        "heavy_nh4reo4"
+      ]
+    },
+    {
+      "formula": "OsO2",
+      "name": "二氧化锇",
+      "elements": [
+        8,
+        76
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_pgm"
+      ]
+    },
+    {
+      "formula": "OsO4",
+      "name": "四氧化锇",
+      "elements": [
+        8,
+        76
+      ],
+      "solubility": "可溶",
+      "note": "拓展：常温水中可溶；这是高毒性物质的知识条目。",
+      "source_ids": [
+        "heavy_oso4"
+      ]
+    },
+    {
+      "formula": "IrO2",
+      "name": "二氧化铱",
+      "elements": [
+        8,
+        77
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中溶解量极低。",
+      "source_ids": [
+        "heavy_pgm"
+      ]
+    },
+    {
+      "formula": "IrCl3",
+      "name": "三氯化铱（无水）",
+      "elements": [
+        17,
+        77
+      ],
+      "solubility": "难溶",
+      "note": "拓展：指无水物；水合三氯化铱的水溶性不同。",
+      "source_ids": [
+        "heavy_pgm"
+      ]
+    },
+    {
+      "formula": "PtCl2",
+      "name": "二氯化铂",
+      "elements": [
+        17,
+        78
+      ],
+      "solubility": "难溶",
+      "note": "拓展：常温水中难溶。",
+      "source_ids": [
+        "heavy_ptcl2"
+      ]
+    },
+    {
+      "formula": "K2PtCl4",
+      "name": "四氯合铂酸钾",
+      "elements": [
+        17,
+        19,
+        78
+      ],
+      "solubility": "可溶",
+      "note": "拓展：含铂的配合物盐，可以溶于水。",
+      "source_ids": [
+        "heavy_k2ptcl4"
+      ]
+    },
+    {
+      "formula": "AuCl3",
+      "name": "三氯化金",
+      "elements": [
+        17,
+        79
+      ],
+      "solubility": "水解",
+      "note": "拓展：可溶于水，但伴随水解与配位形态变化。",
+      "source_ids": [
+        "heavy_aucl3",
+        "heavy_aucl3_hydrolysis"
+      ]
+    },
+    {
+      "formula": "HAuCl4*3H2O",
+      "name": "三水合氯金酸",
+      "elements": [
+        1,
+        8,
+        17,
+        79
+      ],
+      "solubility": "可溶",
+      "note": "拓展：可溶于水的含金配合物。",
+      "source_ids": [
+        "heavy_haucl4"
+      ]
+    },
+    {
+      "formula": "HgO",
+      "name": "氧化汞",
+      "elements": [
+        8,
+        80
+      ],
+      "solubility": "难溶",
+      "note": "常温水中难溶；红色与黄色氧化汞均不能当作易溶物。",
+      "source_ids": [
+        "heavy_hgo"
+      ]
+    },
+    {
+      "formula": "HgCl2",
+      "name": "氯化汞",
+      "elements": [
+        17,
+        80
+      ],
+      "solubility": "可溶",
+      "note": "常温水中可溶；与难溶的氯化亚汞不同。",
+      "source_ids": [
+        "heavy_hgcl2"
+      ]
+    },
+    {
+      "formula": "TlCl",
+      "name": "氯化亚铊",
+      "elements": [
+        17,
+        81
+      ],
+      "solubility": "微溶",
+      "note": "拓展：冷水中仅少量溶解。",
+      "source_ids": [
+        "heavy_thallium"
+      ]
+    },
+    {
+      "formula": "Tl2SO4",
+      "name": "硫酸亚铊",
+      "elements": [
+        8,
+        16,
+        81
+      ],
+      "solubility": "可溶",
+      "note": "拓展：常温水中可溶。",
+      "source_ids": [
+        "heavy_thallium"
+      ]
+    },
+    {
+      "formula": "PbO",
+      "name": "氧化铅",
+      "elements": [
+        8,
+        82
+      ],
+      "solubility": "难溶",
+      "note": "常温水中难溶。",
+      "source_ids": [
+        "heavy_pbo"
+      ]
+    },
+    {
+      "formula": "PbSO4",
+      "name": "硫酸铅",
+      "elements": [
+        8,
+        16,
+        82
+      ],
+      "solubility": "难溶",
+      "note": "常温水中难溶。",
+      "source_ids": [
+        "heavy_pbso4"
+      ]
+    },
+    {
+      "formula": "Bi2O3",
+      "name": "氧化铋",
+      "elements": [
+        8,
+        83
+      ],
+      "solubility": "难溶",
+      "note": "拓展：冷水中难溶；铋虽常被视作稳定，实际上没有稳定同位素。",
+      "source_ids": [
+        "heavy_bismuth",
+        "heavy_bi_isotope"
+      ]
+    },
+    {
+      "formula": "BiCl3",
+      "name": "三氯化铋",
+      "elements": [
+        17,
+        83
+      ],
+      "solubility": "水解",
+      "note": "拓展：遇水形成难溶的氯氧化铋；铋没有稳定同位素。",
+      "source_ids": [
+        "heavy_bismuth",
+        "heavy_bi_isotope"
+      ]
+    },
+    {
+      "formula": "ThO2",
+      "name": "二氧化钍",
+      "elements": [
+        8,
+        90
+      ],
+      "solubility": "难溶",
+      "note": "保留条目：常温水中难溶；钍是放射性元素。",
+      "source_ids": [
+        "heavy_tho2"
+      ]
+    },
+    {
+      "formula": "UO2",
+      "name": "二氧化铀",
+      "elements": [
+        8,
+        92
+      ],
+      "solubility": "难溶",
+      "note": "保留条目：常温水中难溶；铀是放射性元素。",
+      "source_ids": [
+        "heavy_uo2"
+      ]
+    }
+  ],
+  "element_compounds": {
+    "44": [
+      "RuO2",
+      "RuCl3"
+    ],
+    "45": [
+      "Rh2O3",
+      "RhCl3*3H2O"
+    ],
+    "46": [
+      "PdO",
+      "K2PdCl4"
+    ],
+    "47": [
+      "AgNO3",
+      "AgCl"
+    ],
+    "48": [
+      "CdS",
+      "CdCl2"
+    ],
+    "49": [
+      "In2O3",
+      "InCl3"
+    ],
+    "50": [
+      "SnO2",
+      "SnCl2"
+    ],
+    "51": [
+      "Sb2O3",
+      "SbCl3"
+    ],
+    "52": [
+      "TeO2",
+      "H6TeO6"
+    ],
+    "53": [
+      "KI",
+      "KIO3"
+    ],
+    "54": [
+      "XeF2",
+      "XeF4"
+    ],
+    "55": [
+      "CsCl",
+      "CsNO3"
+    ],
+    "56": [
+      "BaSO4",
+      "BaCl2"
+    ],
+    "57": [
+      "La2O3",
+      "LaCl3*7H2O"
+    ],
+    "58": [
+      "CeO2",
+      "Ce(NO3)3*6H2O"
+    ],
+    "59": [
+      "Pr6O11",
+      "PrCl3*6H2O"
+    ],
+    "60": [
+      "Nd2O3",
+      "NdCl3"
+    ],
+    "62": [
+      "Sm2O3",
+      "SmCl3*6H2O"
+    ],
+    "63": [
+      "Eu2O3",
+      "EuCl3*6H2O"
+    ],
+    "64": [
+      "Gd2O3",
+      "GdCl3*6H2O"
+    ],
+    "65": [
+      "Tb4O7",
+      "TbCl3"
+    ],
+    "66": [
+      "Dy2O3",
+      "DyCl3"
+    ],
+    "67": [
+      "Ho2O3",
+      "HoCl3*6H2O"
+    ],
+    "68": [
+      "Er2O3",
+      "ErCl3"
+    ],
+    "69": [
+      "Tm2O3",
+      "TmCl3"
+    ],
+    "70": [
+      "Yb2O3",
+      "YbCl3*6H2O"
+    ],
+    "71": [
+      "Lu2O3",
+      "LuCl3*6H2O"
+    ],
+    "72": [
+      "HfO2",
+      "HfCl4"
+    ],
+    "73": [
+      "Ta2O5",
+      "TaCl5"
+    ],
+    "74": [
+      "WO3",
+      "Na2WO4"
+    ],
+    "75": [
+      "ReO2",
+      "NH4ReO4"
+    ],
+    "76": [
+      "OsO2",
+      "OsO4"
+    ],
+    "77": [
+      "IrO2",
+      "IrCl3"
+    ],
+    "78": [
+      "PtCl2",
+      "K2PtCl4"
+    ],
+    "79": [
+      "AuCl3",
+      "HAuCl4*3H2O"
+    ],
+    "80": [
+      "HgO",
+      "HgCl2"
+    ],
+    "81": [
+      "TlCl",
+      "Tl2SO4"
+    ],
+    "82": [
+      "PbO",
+      "PbSO4"
+    ],
+    "83": [
+      "Bi2O3",
+      "BiCl3"
+    ],
+    "90": [
+      "ThO2"
+    ],
+    "92": [
+      "UO2"
+    ]
+  },
+  "exceptions": {
+    "61": "钷没有稳定同位素，不列入非放射性元素的两种化合物覆盖要求。",
+    "83": "铋没有稳定同位素，Bi-209 的半衰期极长；额外保留并补足两种化合物供学习。",
+    "90": "钍为放射性元素，仅保留既有二氧化钍知识条目，不属于两种化合物覆盖要求。",
+    "92": "铀为放射性元素，仅保留既有二氧化铀知识条目，不属于两种化合物覆盖要求。"
+  }
+}

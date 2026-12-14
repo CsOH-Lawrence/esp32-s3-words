@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-25",
+  "firmware_compiled": true,
+  "firmware_bytes": 6259888,
+  "application_partition_bytes": 6291456,
+  "partition_free_bytes": 31568,
+  "firmware_elf_hash_matches": true,
+  "apps_linked": [
+    "Physics",
+    "Chemistry"
+  ],
+  "formulas": 36,
+  "elements": 118,
+  "balanced_reactions": 30,
+  "database_bytes": 19272,
+  "native_ui_all_details_passed": true,
+  "data_validation_passed": true,
+  "external_file_fallback_tested_on_computer": true,
+  "sd_hardware_tested": false,
+  "device_flashed": true,
+  "credentials_unchanged": true,
+  "preview_note": "Actual LVGL UI rendered on the computer, not device photographs.",
+  "flash_hash_verified": true,
+  "device_boot": {
+    "firmware_hash_matches": true,
+    "desktop_started": true,
+    "installed_apps": {
+      "Squareline": 3,
+      "Calculator": 4,
+      "Equations": 5,
+      "Graph": 6,
+      "Physics": 7,
+      "Chemistry": 8,
+      "Words": 9,
+      "Blocks": 10
+    },
+    "vocabulary_words": 3851,
+    "runtime_error_detected": false,
+    "passed": true
+  },
+  "application_only_write": true,
+  "cloud_bitmap_bytes": 80000,
+  "cloud_sampling_on_device": false,
+  "cloud_native_stress_passed": true,
+  "on_device_cloud_scroll_verified": false
+}

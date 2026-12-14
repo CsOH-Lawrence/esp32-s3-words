@@ -1,0 +1,11 @@
+{
+  "entries": 3851,
+  "blob_bytes": 509804,
+  "gzip_bytes": 252200,
+  "pool_bytes": 432768,
+  "with_sentence": 3546,
+  "unique_chars": 2881,
+  "cjk_chars": 2739,
+  "max_meaning": 84,
+  "avg_meaning": 10.6
+}

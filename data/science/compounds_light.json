@@ -1,0 +1,2077 @@
+{
+  "sources": [
+    {
+      "id": "light_rules",
+      "title": "OpenStax Chemistry：水中离子化合物溶解性规则",
+      "url": "https://openstax.org/books/chemistry/pages/4-2-classifying-chemical-reactions",
+      "scope": "常见氯化物、硫酸盐、碳酸盐、氢氧化物、硝酸盐、铵盐的定性规则；不用于推断稀有元素化合物。"
+    },
+    {
+      "id": "light_merck",
+      "title": "Sigma-Aldrich：无机物水中溶解度随温度变化",
+      "url": "https://www.sigmaaldrich.com/US/en/support/calculators-and-apps/solubility-table-compounds-water-temperature",
+      "scope": "表中常见盐、碱的常温数据；易溶、可溶等按中学定性方式概括，不把酸中溶解当水中溶解。"
+    },
+    {
+      "id": "light_caoh",
+      "title": "USP Food Chemicals Codex：氢氧化钙",
+      "url": "https://doi.usp.org/USPFCC/FCC_F100272_05_01.html",
+      "scope": "25摄氏度的水溶解量支持微溶分类。"
+    },
+    {
+      "id": "light_caso4",
+      "title": "ILO/WHO ICSC 1589：无水硫酸钙",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1589.htm",
+      "scope": "20摄氏度约0.2g/100mL水，采用数值判微溶；页面括号英文定性词与数值不一致，未照抄。"
+    },
+    {
+      "id": "light_naco3",
+      "title": "ILO/WHO ICSC 1135：无水碳酸钠",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1135.htm",
+      "scope": "常温水中易溶，溶液呈碱性。"
+    },
+    {
+      "id": "light_li",
+      "title": "IPCS：Lithium and lithium compounds",
+      "url": "https://www.inchem.org/documents/kemi/kemi/ah2002_16.pdf",
+      "scope": "碳酸锂常温约13.3g/L，氯化锂易溶；不作为药物用途说明。"
+    },
+    {
+      "id": "light_lioh",
+      "title": "ILO/WHO ICSC 0913：氢氧化锂",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0913.htm",
+      "scope": "氢氧化锂在20摄氏度的水中溶解性。"
+    },
+    {
+      "id": "light_be",
+      "title": "WHO/IPCS：Beryllium and beryllium compounds",
+      "url": "https://iris.who.int/bitstream/handle/10665/42369/9241530324.pdf?isAllowed=y&sequence=1",
+      "scope": "氧化铍极低水溶解性和氯化铍的高水溶解性。"
+    },
+    {
+      "id": "light_boric",
+      "title": "ILO/WHO ICSC 0991：硼酸",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0991.htm",
+      "scope": "20摄氏度水中溶解度约5.6g/100mL，支持可溶。"
+    },
+    {
+      "id": "light_boron",
+      "title": "WHO/IPCS EHC 204：Boron",
+      "url": "https://www.inchem.org/documents/ehc/ehc/ehc204.htm",
+      "scope": "氧化硼在水中水解为硼酸，区别于仅物理溶解。"
+    },
+    {
+      "id": "light_mgo",
+      "title": "ILO/WHO ICSC 0504：氧化镁",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0504.htm",
+      "scope": "氧化镁水中溶解性低。"
+    },
+    {
+      "id": "light_alo",
+      "title": "ILO/WHO ICSC 0351：氧化铝",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0351.htm",
+      "scope": "常温水中不溶。"
+    },
+    {
+      "id": "light_niosh",
+      "title": "NIOSH NMAM 第5版：可溶金属化合物附表",
+      "url": "https://www.cdc.gov/niosh/docs/2014-151/pdfs/chapters/chapter-sm.pdf",
+      "scope": "仅采用铁氧化物、铁盐、氧化镍、硫酸镍、二硫化钼、钼酸钠等与其他基础资料一致的条目；不套用该附录中有歧义的银/铝通说。"
+    },
+    {
+      "id": "light_sc",
+      "title": "Thermo Fisher：含钪样品的处理",
+      "url": "https://knowledge1.thermofisher.com/Trace_Elemental_Analysis/Inductively_Coupled_Plasma_-_Optical_Emission_Spectroscopy_ICP-OES/iCAP_OES_Application_Notes/Preparation_for_Samples_Containing_Scandium",
+      "scope": "氧化钪水中难溶，溶液中钪易水解。"
+    },
+    {
+      "id": "light_sccl",
+      "title": "Thermo Fisher：六水氯化钪",
+      "url": "https://www.fishersci.com/shop/products/scandium-iii-chloride-hexahydrate-reacton-99-9-reo-thermo-scientific/AA1121803",
+      "scope": "六水合物的水溶性；未声称数值溶解度。"
+    },
+    {
+      "id": "light_ti",
+      "title": "WHO/IPCS EHC 24：Titanium",
+      "url": "https://inchem.org/documents/ehc/ehc/ehc24.htm",
+      "scope": "二氧化钛在水中不溶；四氯化钛遇水分解。"
+    },
+    {
+      "id": "light_v",
+      "title": "WHO/IPCS CICAD 29：无机钒化合物",
+      "url": "https://inchem.org/documents/cicads/cicads/cicad29.htm",
+      "scope": "五氧化二钒有限水溶解量，按中学口径归入微溶。"
+    },
+    {
+      "id": "light_vos",
+      "title": "ATSDR：钒化合物物理化学性质",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK592345/table/ch4.tab2/?report=objectonly",
+      "scope": "五水硫酸氧钒 readily soluble in water。"
+    },
+    {
+      "id": "light_cro",
+      "title": "ILO/WHO ICSC 1531：氧化铬(III)",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1531.htm",
+      "scope": "氧化铬(III)水中不溶。"
+    },
+    {
+      "id": "light_mno",
+      "title": "ILO/WHO ICSC 0175：二氧化锰",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0175.htm",
+      "scope": "二氧化锰水中不溶。"
+    },
+    {
+      "id": "light_coo",
+      "title": "ILO/WHO ICSC 1551：氧化钴(II)",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1551.htm",
+      "scope": "氧化钴(II)水中不溶。"
+    },
+    {
+      "id": "light_cuo",
+      "title": "PubChem：氧化铜(II)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper%28II%29_oxide",
+      "scope": "HSDB所列水中几乎不溶，与酸中反应分开。"
+    },
+    {
+      "id": "light_cu2o",
+      "title": "ILO/WHO ICSC 0421：氧化亚铜",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0421.htm",
+      "scope": "氧化亚铜常温水中几乎不溶。"
+    },
+    {
+      "id": "light_zno",
+      "title": "ILO/WHO ICSC 0208：氧化锌",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0208.htm",
+      "scope": "普通氧化锌粉末水中不溶，不套用纳米形态。"
+    },
+    {
+      "id": "light_gaas",
+      "title": "IARC：Gallium Arsenide",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK321691/",
+      "scope": "砷化镓在纯水中溶解性很低。"
+    },
+    {
+      "id": "light_gao",
+      "title": "Thermo Fisher：氧化镓(III) SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/results.aspx?LANGUAGE=d__EN&PLANT=d__ALF&SKU=ALFAA42528&SUBFORMAT=d__CGV4&page=NewSearch",
+      "scope": "已打开有效SDS，水溶性一栏为不溶；2026-07-24修订版。"
+    },
+    {
+      "id": "light_geo",
+      "title": "PubChem：二氧化锗",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/germanium%20dioxide",
+      "scope": "二氧化锗常温有限水溶解性及晶型差异，不能一概视为易溶。"
+    },
+    {
+      "id": "light_gecl",
+      "title": "PubChem：四氯化锗",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Germanium-chloride",
+      "scope": "四氯化锗遇水水解。"
+    },
+    {
+      "id": "light_as",
+      "title": "WHO/IPCS EHC 18：Arsenic",
+      "url": "https://www.inchem.org/documents/ehc/ehc/ehc018.htm",
+      "scope": "三氧化二砷25摄氏度约2%溶于水，溶液含亚砷酸。"
+    },
+    {
+      "id": "light_se",
+      "title": "ILO/WHO ICSC 0946：二氧化硒",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0946.htm",
+      "scope": "二氧化硒常温水中溶解量高；溶液成酸，按化学式解释为亚硒酸。"
+    },
+    {
+      "id": "light_nase",
+      "title": "Thermo Fisher Alfa Aesar 生化试剂目录",
+      "url": "https://documents.thermofisher.com/TFS-Assets/LCD/brochures/alfa-aesar-biochemicals-brochure.pdf",
+      "scope": "Na2SeO3无水亚硒酸钠条目明示freely soluble in water。"
+    },
+    {
+      "id": "light_kr",
+      "title": "NIST Chemistry WebBook：二氟化氪",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C13773814",
+      "scope": "确认KrF2化合物身份；该页没有常温水中溶解性，未据此编造溶解性。"
+    },
+    {
+      "id": "light_krau",
+      "title": "RSC 1975：Krypton fluoride chemistry",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/1975/c3/c39750000623",
+      "scope": "原始论文确认KrF+AuF6-盐存在；未提供本库可用的常温水中溶解度。"
+    },
+    {
+      "id": "light_yo",
+      "title": "Thermo Fisher：氧化钇(III) SDS",
+      "url": "https://assets.thermofisher.com/DirectWebViewer/private/results.aspx?LANGUAGE=d__EN&PLANT=d__ALF&SKU=ALFAA44286&SUBFORMAT=d__CGV4&page=NewSearch",
+      "scope": "氧化钇水中不溶。"
+    },
+    {
+      "id": "light_ycl",
+      "title": "Thermo Fisher：六水氯化钇",
+      "url": "https://www.fishersci.com/shop/products/yttrium-iii-chloride-hexahydrate-99-9-trace-metal-basis-thermo-scientific/AC199180500",
+      "scope": "六水氯化钇水中可溶。"
+    },
+    {
+      "id": "light_zro",
+      "title": "美国化学会：Zirconium(IV) Oxide CLIP",
+      "url": "https://www.acs.org/content/dam/acsorg/about/governance/committees/chemicalsafety/safetypractices/clip-zirconium-oxide.pdf",
+      "scope": "ACS化学教育资料列明ZrO2水中不溶。"
+    },
+    {
+      "id": "light_zrocl",
+      "title": "Thermo Fisher：八水氯氧化锆",
+      "url": "https://www.thermofisher.com/order/catalog/product/tw/en/A12342.36",
+      "scope": "八水氯氧化锆水中可溶。"
+    },
+    {
+      "id": "light_nbo",
+      "title": "PubChem：五氧化二铌",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Niobium-pentoxide",
+      "scope": "五氧化二铌水中不溶。"
+    },
+    {
+      "id": "light_nbcl",
+      "title": "Thermo Fisher：五氯化铌",
+      "url": "https://www.thermofisher.com/order/catalog/product/201690500",
+      "scope": "接触水放出气体，不能视为普通可溶盐。"
+    },
+    {
+      "id": "light_mo",
+      "title": "日本环境省：Molybdenum and its compounds",
+      "url": "https://www.env.go.jp/en/chemi/chemicals/profile_erac/profile10/pf1-17.pdf",
+      "scope": "MoS2在水中不溶；钼酸钠25摄氏度水中溶解量高。"
+    },
+    {
+      "id": "light_noble",
+      "title": "RSC Periodic Table：氦、氖、氩",
+      "url": "https://periodic-table.rsc.org/element/18/Argon",
+      "scope": "氩的惰性以及特殊低温化合物HArF，说明常温常压普通化合物例外。"
+    },
+    {
+      "id": "light_he",
+      "title": "RSC Periodic Table：Helium",
+      "url": "https://periodic-table.rsc.org/element/2/helium",
+      "scope": "氦常规条件下的惰性。"
+    },
+    {
+      "id": "light_ne",
+      "title": "RSC Periodic Table：Neon",
+      "url": "https://periodic-table.rsc.org/element/10/neon",
+      "scope": "氖常规条件下的惰性。"
+    },
+    {
+      "id": "light_sicl",
+      "title": "PubChem：四氯化硅",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Silicon-tetrachloride",
+      "scope": "ICSC水溶性栏目为反应；遇水生成氯化氢。"
+    },
+    {
+      "id": "light_so3",
+      "title": "ILO/WHO ICSC 1202：三氧化硫",
+      "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=1202",
+      "scope": "三氧化硫遇水剧烈反应生成硫酸。"
+    },
+    {
+      "id": "light_co2",
+      "title": "ILO/WHO ICSC 0021：二氧化碳",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0021.htm",
+      "scope": "二氧化碳可溶于水但有限，数值随温压变化。"
+    },
+    {
+      "id": "light_acid",
+      "title": "ILO/WHO ICSC 0183：硝酸",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0183.htm",
+      "scope": "硝酸与水混溶。"
+    },
+    {
+      "id": "light_hcl",
+      "title": "ILO/WHO ICSC 0163：氯化氢",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0163.htm",
+      "scope": "气态氯化氢水中溶解量很高；气体定性不套用固体分级。"
+    },
+    {
+      "id": "light_ch4",
+      "title": "ILO/WHO ICSC 0291：甲烷",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0291.htm",
+      "scope": "常温气体在水中溶解体积很小。"
+    },
+    {
+      "id": "light_co",
+      "title": "ILO/WHO ICSC 0023：一氧化碳",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0023.htm",
+      "scope": "常温气体在水中溶解体积很小。"
+    },
+    {
+      "id": "light_nh3",
+      "title": "ILO/WHO ICSC 0414：无水氨",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0414.htm",
+      "scope": "常温氨在水中溶解量很高，并放热。"
+    },
+    {
+      "id": "light_so2",
+      "title": "ILO/WHO ICSC 0074：二氧化硫",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0074.htm",
+      "scope": "溶于水形成酸性体系；气体不套用固体分级，卡片体积单位疑义故不引用数值。"
+    },
+    {
+      "id": "light_h2o2",
+      "title": "ILO/WHO ICSC 0164：过氧化氢",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0164.htm",
+      "scope": "与水混溶。"
+    },
+    {
+      "id": "light_h2so4",
+      "title": "ILO/WHO ICSC 0362：硫酸",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0362.htm",
+      "scope": "常温与水混溶，混合放出大量热。"
+    },
+    {
+      "id": "light_h3po4",
+      "title": "ILO/WHO ICSC 1008：磷酸",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1008.htm",
+      "scope": "纯物质熔点42摄氏度，水中高度可溶。"
+    },
+    {
+      "id": "light_cao",
+      "title": "ILO/WHO ICSC 0409：氧化钙",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0409.htm",
+      "scope": "水中发生化学反应并放热，不按普通溶解处理。"
+    },
+    {
+      "id": "light_sio2",
+      "title": "ILO/WHO ICSC 0809：方石英",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0809.htm",
+      "scope": "结晶二氧化硅水中不溶。"
+    },
+    {
+      "id": "light_caf2",
+      "title": "ILO/WHO ICSC 1323：氟化钙",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1323.htm",
+      "scope": "20摄氏度水中不溶。"
+    },
+    {
+      "id": "light_nasil",
+      "title": "ILO/WHO ICSC 0359：无水偏硅酸钠",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0359.htm",
+      "scope": "无水硅酸钠水溶性良好。"
+    },
+    {
+      "id": "light_nasulfite",
+      "title": "ILO/WHO ICSC 1200：亚硫酸钠",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1200.htm",
+      "scope": "20摄氏度水中溶解量支持易溶。"
+    },
+    {
+      "id": "light_poxide",
+      "title": "PubChem：Phosphorus pentoxide",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Phosphorus-pentoxide",
+      "scope": "CAMEO/ICSC水反应条目；形成磷酸类物质，与水量和条件有关。"
+    },
+    {
+      "id": "light_rbco",
+      "title": "Thermo Fisher：碳酸铷",
+      "url": "https://www.thermofisher.com/order/catalog/product/A12240.14",
+      "scope": "产品条目列出20摄氏度水中很高的溶解量，仅据此定性，不收录该异常大数值。"
+    },
+    {
+      "id": "light_srco",
+      "title": "PubChem：碳酸锶",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/strontium_carbonate",
+      "scope": "HSDB资料列常温约11mg/L，与普通碳酸盐难溶规则相符；不复制同页ICSC数值单位差异。"
+    },
+    {
+      "id": "light_naaso",
+      "title": "ILO/WHO ICSC 1603：亚砷酸钠",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1603.htm",
+      "scope": "常温水中溶解性很好。"
+    }
+  ],
+  "compounds": [
+    {
+      "formula": "H2O",
+      "name": "水",
+      "elements": [
+        1,
+        8
+      ],
+      "solubility": "溶剂本身",
+      "note": "本身就是这里讨论的溶剂，不标易溶或难溶。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "HCl",
+      "name": "氯化氢",
+      "elements": [
+        1,
+        17
+      ],
+      "solubility": "易溶",
+      "note": "气体；水溶液称盐酸。溶解并电离，溶解量受温度和分压影响。",
+      "source_ids": [
+        "light_hcl"
+      ]
+    },
+    {
+      "formula": "H2O2",
+      "name": "过氧化氢",
+      "elements": [
+        1,
+        8
+      ],
+      "solubility": "互溶",
+      "note": "与水可形成不同浓度的溶液，双氧水是其水溶液。",
+      "source_ids": [
+        "light_h2o2"
+      ]
+    },
+    {
+      "formula": "Li2CO3",
+      "name": "碳酸锂",
+      "elements": [
+        3,
+        6,
+        8
+      ],
+      "solubility": "可溶",
+      "note": "扩展；溶解量比钠、钾的碳酸盐小，升温时反而下降。",
+      "source_ids": [
+        "light_li"
+      ]
+    },
+    {
+      "formula": "LiOH",
+      "name": "氢氧化锂",
+      "elements": [
+        1,
+        3,
+        8
+      ],
+      "solubility": "易溶",
+      "note": "扩展；可溶强碱。",
+      "source_ids": [
+        "light_lioh"
+      ]
+    },
+    {
+      "formula": "BeO",
+      "name": "氧化铍",
+      "elements": [
+        4,
+        8
+      ],
+      "solubility": "难溶",
+      "note": "扩展；纯水中溶解量极小；两性不等于能溶于水。",
+      "source_ids": [
+        "light_be"
+      ]
+    },
+    {
+      "formula": "BeCl2",
+      "name": "氯化铍",
+      "elements": [
+        4,
+        17
+      ],
+      "solubility": "易溶",
+      "note": "扩展；溶于水后溶液因水解呈酸性。",
+      "source_ids": [
+        "light_be"
+      ]
+    },
+    {
+      "formula": "H3BO3",
+      "name": "硼酸",
+      "elements": [
+        1,
+        5,
+        8
+      ],
+      "solubility": "可溶",
+      "note": "扩展；常温能溶解，热水中溶解更多。",
+      "source_ids": [
+        "light_boric"
+      ]
+    },
+    {
+      "formula": "B2O3",
+      "name": "氧化硼",
+      "elements": [
+        5,
+        8
+      ],
+      "solubility": "与水反应",
+      "note": "扩展；水中逐渐形成硼酸，不宜只作物理溶解理解。",
+      "source_ids": [
+        "light_boron"
+      ]
+    },
+    {
+      "formula": "CO2",
+      "name": "二氧化碳",
+      "elements": [
+        6,
+        8
+      ],
+      "solubility": "可溶",
+      "note": "气体；部分与水形成碳酸。受温度与分压影响，不套用固体分级。",
+      "source_ids": [
+        "light_co2"
+      ]
+    },
+    {
+      "formula": "CO",
+      "name": "一氧化碳",
+      "elements": [
+        6,
+        8
+      ],
+      "solubility": "难溶",
+      "note": "气体；常温水中溶解量很小，受温压影响。",
+      "source_ids": [
+        "light_co"
+      ]
+    },
+    {
+      "formula": "CaCO3",
+      "name": "碳酸钙",
+      "elements": [
+        6,
+        8,
+        20
+      ],
+      "solubility": "难溶",
+      "note": "石灰石、大理石主要成分；酸中反应消失不等于水中易溶。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "CH4",
+      "name": "甲烷",
+      "elements": [
+        1,
+        6
+      ],
+      "solubility": "难溶",
+      "note": "气体；常温水中溶解量很小，受温压影响。",
+      "source_ids": [
+        "light_ch4"
+      ]
+    },
+    {
+      "formula": "NH3",
+      "name": "氨",
+      "elements": [
+        1,
+        7
+      ],
+      "solubility": "易溶",
+      "note": "气体；与水存在化学平衡，氨水是混合物。",
+      "source_ids": [
+        "light_nh3"
+      ]
+    },
+    {
+      "formula": "NH4Cl",
+      "name": "氯化铵",
+      "elements": [
+        1,
+        7,
+        17
+      ],
+      "solubility": "易溶",
+      "note": "常见铵盐，水溶液呈酸性。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "HNO3",
+      "name": "硝酸",
+      "elements": [
+        1,
+        7,
+        8
+      ],
+      "solubility": "互溶",
+      "note": "与水混溶；浓、稀硝酸反应产物可能不同。",
+      "source_ids": [
+        "light_acid"
+      ]
+    },
+    {
+      "formula": "NaF",
+      "name": "氟化钠",
+      "elements": [
+        9,
+        11
+      ],
+      "solubility": "可溶",
+      "note": "扩展；与难溶的氟化钙区别。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "CaF2",
+      "name": "氟化钙",
+      "elements": [
+        9,
+        20
+      ],
+      "solubility": "难溶",
+      "note": "萤石主要成分；扩展。",
+      "source_ids": [
+        "light_caf2"
+      ]
+    },
+    {
+      "formula": "NaCl",
+      "name": "氯化钠",
+      "elements": [
+        11,
+        17
+      ],
+      "solubility": "易溶",
+      "note": "食盐主要成分。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "NaOH",
+      "name": "氢氧化钠",
+      "elements": [
+        1,
+        8,
+        11
+      ],
+      "solubility": "易溶",
+      "note": "常见强碱，溶解放热。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Na2CO3",
+      "name": "碳酸钠",
+      "elements": [
+        6,
+        8,
+        11
+      ],
+      "solubility": "易溶",
+      "note": "俗称纯碱或苏打；水溶液呈碱性。",
+      "source_ids": [
+        "light_naco3"
+      ]
+    },
+    {
+      "formula": "NaHCO3",
+      "name": "碳酸氢钠",
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ],
+      "solubility": "可溶",
+      "note": "俗称小苏打；常温溶解量比碳酸钠小。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "MgO",
+      "name": "氧化镁",
+      "elements": [
+        8,
+        12
+      ],
+      "solubility": "难溶",
+      "note": "水中溶解性低；可缓慢水合生成难溶的氢氧化镁。",
+      "source_ids": [
+        "light_mgo"
+      ]
+    },
+    {
+      "formula": "MgCl2",
+      "name": "氯化镁",
+      "elements": [
+        12,
+        17
+      ],
+      "solubility": "易溶",
+      "note": "水合物也常见。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Mg(OH)2",
+      "name": "氢氧化镁",
+      "elements": [
+        1,
+        8,
+        12
+      ],
+      "solubility": "难溶",
+      "note": "白色沉淀；能与酸反应。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "Al2O3",
+      "name": "氧化铝",
+      "elements": [
+        8,
+        13
+      ],
+      "solubility": "难溶",
+      "note": "两性氧化物；与酸、强碱反应不等于水溶。",
+      "source_ids": [
+        "light_alo"
+      ]
+    },
+    {
+      "formula": "AlCl3",
+      "name": "氯化铝",
+      "elements": [
+        13,
+        17
+      ],
+      "solubility": "易溶",
+      "note": "溶于水后显著水解；不等于在水中保持无水分子结构。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Al(OH)3",
+      "name": "氢氧化铝",
+      "elements": [
+        1,
+        8,
+        13
+      ],
+      "solubility": "难溶",
+      "note": "两性氢氧化物，可与酸、强碱反应。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "SiO2",
+      "name": "二氧化硅",
+      "elements": [
+        8,
+        14
+      ],
+      "solubility": "难溶",
+      "note": "石英的主要成分。",
+      "source_ids": [
+        "light_sio2"
+      ]
+    },
+    {
+      "formula": "Na2SiO3",
+      "name": "硅酸钠",
+      "elements": [
+        8,
+        11,
+        14
+      ],
+      "solubility": "可溶",
+      "note": "水溶液常称水玻璃；加酸可形成硅酸凝胶。",
+      "source_ids": [
+        "light_nasil"
+      ]
+    },
+    {
+      "formula": "SiCl4",
+      "name": "四氯化硅",
+      "elements": [
+        14,
+        17
+      ],
+      "solubility": "水解",
+      "note": "遇水生成含硅水解产物和氯化氢，不能标成普通可溶。",
+      "source_ids": [
+        "light_sicl"
+      ]
+    },
+    {
+      "formula": "P2O5",
+      "name": "五氧化二磷",
+      "elements": [
+        8,
+        15
+      ],
+      "solubility": "与水反应",
+      "note": "中学常用组成式；分子式常写P4O10。与足量水反应形成磷酸。",
+      "source_ids": [
+        "light_poxide"
+      ]
+    },
+    {
+      "formula": "Ca3(PO4)2",
+      "name": "磷酸钙",
+      "elements": [
+        8,
+        15,
+        20
+      ],
+      "solubility": "难溶",
+      "note": "磷酸盐中常见难溶例子。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "H3PO4",
+      "name": "磷酸",
+      "elements": [
+        1,
+        8,
+        15
+      ],
+      "solubility": "易溶",
+      "note": "常见含氧酸。",
+      "source_ids": [
+        "light_h3po4"
+      ]
+    },
+    {
+      "formula": "SO2",
+      "name": "二氧化硫",
+      "elements": [
+        8,
+        16
+      ],
+      "solubility": "易溶",
+      "note": "气体；与水建立酸性平衡，受温压影响。",
+      "source_ids": [
+        "light_so2"
+      ]
+    },
+    {
+      "formula": "H2SO4",
+      "name": "硫酸",
+      "elements": [
+        1,
+        8,
+        16
+      ],
+      "solubility": "互溶",
+      "note": "与水混溶且放出大量热；浓、稀硫酸性质不同。",
+      "source_ids": [
+        "light_h2so4"
+      ]
+    },
+    {
+      "formula": "SO3",
+      "name": "三氧化硫",
+      "elements": [
+        8,
+        16
+      ],
+      "solubility": "与水反应",
+      "note": "与水反应形成硫酸，不能当作单纯溶解。",
+      "source_ids": [
+        "light_so3"
+      ]
+    },
+    {
+      "formula": "CuSO4",
+      "name": "硫酸铜",
+      "elements": [
+        8,
+        16,
+        29
+      ],
+      "solubility": "易溶",
+      "note": "无水物白色；水溶液呈蓝色。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "AgCl",
+      "name": "氯化银",
+      "elements": [
+        17,
+        47
+      ],
+      "solubility": "难溶",
+      "note": "白色沉淀；能在氨水中形成配合物而溶解。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "KCl",
+      "name": "氯化钾",
+      "elements": [
+        17,
+        19
+      ],
+      "solubility": "易溶",
+      "note": "常见钾盐。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "KOH",
+      "name": "氢氧化钾",
+      "elements": [
+        1,
+        8,
+        19
+      ],
+      "solubility": "易溶",
+      "note": "常见强碱。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "KMnO4",
+      "name": "高锰酸钾",
+      "elements": [
+        8,
+        19,
+        25
+      ],
+      "solubility": "可溶",
+      "note": "紫色溶液；常温水中可溶，不能把可溶都写成易溶。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "CaO",
+      "name": "氧化钙",
+      "elements": [
+        8,
+        20
+      ],
+      "solubility": "与水反应",
+      "note": "俗称生石灰；与水反应生成氢氧化钙并放热。",
+      "source_ids": [
+        "light_cao"
+      ]
+    },
+    {
+      "formula": "Ca(OH)2",
+      "name": "氢氧化钙",
+      "elements": [
+        1,
+        8,
+        20
+      ],
+      "solubility": "微溶",
+      "note": "俗称熟石灰；澄清石灰水是其水溶液。",
+      "source_ids": [
+        "light_caoh"
+      ]
+    },
+    {
+      "formula": "CaSO4",
+      "name": "硫酸钙",
+      "elements": [
+        8,
+        16,
+        20
+      ],
+      "solubility": "微溶",
+      "note": "无水式；石膏含结晶水。常温水中只能少量溶解。",
+      "source_ids": [
+        "light_caso4"
+      ]
+    },
+    {
+      "formula": "Sc2O3",
+      "name": "氧化钪",
+      "elements": [
+        8,
+        21
+      ],
+      "solubility": "难溶",
+      "note": "扩展；酸中可以溶解不等于水中可溶。",
+      "source_ids": [
+        "light_sc"
+      ]
+    },
+    {
+      "formula": "ScCl3*6H2O",
+      "name": "六水氯化钪",
+      "elements": [
+        1,
+        8,
+        17,
+        21
+      ],
+      "solubility": "可溶",
+      "note": "扩展；水合盐，溶液性质与酸度有关。",
+      "source_ids": [
+        "light_sccl"
+      ]
+    },
+    {
+      "formula": "TiO2",
+      "name": "二氧化钛",
+      "elements": [
+        8,
+        22
+      ],
+      "solubility": "难溶",
+      "note": "扩展；常用于白色颜料。",
+      "source_ids": [
+        "light_ti"
+      ]
+    },
+    {
+      "formula": "TiCl4",
+      "name": "四氯化钛",
+      "elements": [
+        17,
+        22
+      ],
+      "solubility": "水解",
+      "note": "扩展；遇水分解，不能按普通溶解度处理。",
+      "source_ids": [
+        "light_ti"
+      ]
+    },
+    {
+      "formula": "V2O5",
+      "name": "五氧化二钒",
+      "elements": [
+        8,
+        23
+      ],
+      "solubility": "微溶",
+      "note": "扩展；水中仅有限溶解，酸、碱中行为不同。",
+      "source_ids": [
+        "light_v"
+      ]
+    },
+    {
+      "formula": "VOSO4*5H2O",
+      "name": "五水硫酸氧钒",
+      "elements": [
+        1,
+        8,
+        16,
+        23
+      ],
+      "solubility": "易溶",
+      "note": "扩展；含四价钒的代表性盐。",
+      "source_ids": [
+        "light_vos"
+      ]
+    },
+    {
+      "formula": "Cr2O3",
+      "name": "氧化铬(III)",
+      "elements": [
+        8,
+        24
+      ],
+      "solubility": "难溶",
+      "note": "扩展；绿色氧化物。",
+      "source_ids": [
+        "light_cro"
+      ]
+    },
+    {
+      "formula": "K2CrO4",
+      "name": "铬酸钾",
+      "elements": [
+        8,
+        19,
+        24
+      ],
+      "solubility": "易溶",
+      "note": "扩展；六价铬盐，不能与三价铬氧化物混淆。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "MnO2",
+      "name": "二氧化锰",
+      "elements": [
+        8,
+        25
+      ],
+      "solubility": "难溶",
+      "note": "黑色固体，常见氧化剂或催化剂。",
+      "source_ids": [
+        "light_mno"
+      ]
+    },
+    {
+      "formula": "Fe2O3",
+      "name": "氧化铁",
+      "elements": [
+        8,
+        26
+      ],
+      "solubility": "难溶",
+      "note": "赤铁矿主要成分；含三价铁。",
+      "source_ids": [
+        "light_niosh"
+      ]
+    },
+    {
+      "formula": "Fe3O4",
+      "name": "四氧化三铁",
+      "elements": [
+        8,
+        26
+      ],
+      "solubility": "难溶",
+      "note": "磁铁矿主要成分，含二价与三价铁。",
+      "source_ids": [
+        "light_niosh"
+      ]
+    },
+    {
+      "formula": "FeCl2",
+      "name": "氯化亚铁",
+      "elements": [
+        17,
+        26
+      ],
+      "solubility": "易溶",
+      "note": "含二价铁；溶液在空气中容易被氧化。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "FeCl3",
+      "name": "氯化铁",
+      "elements": [
+        17,
+        26
+      ],
+      "solubility": "易溶",
+      "note": "含三价铁；水溶液水解呈酸性。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "FeSO4",
+      "name": "硫酸亚铁",
+      "elements": [
+        8,
+        16,
+        26
+      ],
+      "solubility": "易溶",
+      "note": "含二价铁；常见晶体含结晶水。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "CoCl2",
+      "name": "氯化钴",
+      "elements": [
+        17,
+        27
+      ],
+      "solubility": "易溶",
+      "note": "扩展；无水物与水合物颜色不同。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "CoO",
+      "name": "氧化钴(II)",
+      "elements": [
+        8,
+        27
+      ],
+      "solubility": "难溶",
+      "note": "扩展；不要与三氧化二钴混淆。",
+      "source_ids": [
+        "light_coo"
+      ]
+    },
+    {
+      "formula": "NiO",
+      "name": "氧化镍",
+      "elements": [
+        8,
+        28
+      ],
+      "solubility": "难溶",
+      "note": "扩展；水中难溶。",
+      "source_ids": [
+        "light_niosh"
+      ]
+    },
+    {
+      "formula": "NiSO4",
+      "name": "硫酸镍",
+      "elements": [
+        8,
+        16,
+        28
+      ],
+      "solubility": "可溶",
+      "note": "扩展；常见晶体为水合物，水中可溶，本库不细分具体晶型的数值等级。",
+      "source_ids": [
+        "light_niosh"
+      ]
+    },
+    {
+      "formula": "CuO",
+      "name": "氧化铜",
+      "elements": [
+        8,
+        29
+      ],
+      "solubility": "难溶",
+      "note": "黑色固体；水中难溶而可与酸反应。",
+      "source_ids": [
+        "light_cuo"
+      ]
+    },
+    {
+      "formula": "CuSO4*5H2O",
+      "name": "五水硫酸铜",
+      "elements": [
+        1,
+        8,
+        16,
+        29
+      ],
+      "solubility": "易溶",
+      "note": "蓝色晶体，俗称胆矾或蓝矾。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Cu2O",
+      "name": "氧化亚铜",
+      "elements": [
+        8,
+        29
+      ],
+      "solubility": "难溶",
+      "note": "砖红色固体；醛或还原糖检验中常见。",
+      "source_ids": [
+        "light_cu2o"
+      ]
+    },
+    {
+      "formula": "ZnO",
+      "name": "氧化锌",
+      "elements": [
+        8,
+        30
+      ],
+      "solubility": "难溶",
+      "note": "两性氧化物；这里只讨论普通粉末。",
+      "source_ids": [
+        "light_zno"
+      ]
+    },
+    {
+      "formula": "ZnCl2",
+      "name": "氯化锌",
+      "elements": [
+        17,
+        30
+      ],
+      "solubility": "易溶",
+      "note": "常见锌盐。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "ZnSO4",
+      "name": "硫酸锌",
+      "elements": [
+        8,
+        16,
+        30
+      ],
+      "solubility": "易溶",
+      "note": "常见锌盐。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "GaAs",
+      "name": "砷化镓",
+      "elements": [
+        31,
+        33
+      ],
+      "solubility": "难溶",
+      "note": "扩展；半导体材料，纯水中溶解量很低。",
+      "source_ids": [
+        "light_gaas"
+      ]
+    },
+    {
+      "formula": "Ga2O3",
+      "name": "氧化镓",
+      "elements": [
+        8,
+        31
+      ],
+      "solubility": "难溶",
+      "note": "扩展；酸、碱中反应不等于水中易溶。",
+      "source_ids": [
+        "light_gao"
+      ]
+    },
+    {
+      "formula": "GeO2",
+      "name": "二氧化锗",
+      "elements": [
+        8,
+        32
+      ],
+      "solubility": "微溶",
+      "note": "扩展；水中溶解性依晶型而异。这里概括较易水溶的晶型，致密四方晶型更难溶。",
+      "source_ids": [
+        "light_geo"
+      ]
+    },
+    {
+      "formula": "GeCl4",
+      "name": "四氯化锗",
+      "elements": [
+        17,
+        32
+      ],
+      "solubility": "水解",
+      "note": "扩展；遇水水解，形成含锗水解产物与氯化氢。",
+      "source_ids": [
+        "light_gecl"
+      ]
+    },
+    {
+      "formula": "As2O3",
+      "name": "三氧化二砷",
+      "elements": [
+        8,
+        33
+      ],
+      "solubility": "可溶",
+      "note": "扩展；水中溶解量有限但并非不溶，形成亚砷酸。",
+      "source_ids": [
+        "light_as"
+      ]
+    },
+    {
+      "formula": "SeO2",
+      "name": "二氧化硒",
+      "elements": [
+        8,
+        34
+      ],
+      "solubility": "易溶",
+      "note": "扩展；溶于水形成亚硒酸，兼有化学反应。",
+      "source_ids": [
+        "light_se"
+      ]
+    },
+    {
+      "formula": "Na2SeO3",
+      "name": "亚硒酸钠",
+      "elements": [
+        8,
+        11,
+        34
+      ],
+      "solubility": "易溶",
+      "note": "扩展；含四价硒。",
+      "source_ids": [
+        "light_nase"
+      ]
+    },
+    {
+      "formula": "KBr",
+      "name": "溴化钾",
+      "elements": [
+        19,
+        35
+      ],
+      "solubility": "易溶",
+      "note": "常见溴化物。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "AgBr",
+      "name": "溴化银",
+      "elements": [
+        35,
+        47
+      ],
+      "solubility": "难溶",
+      "note": "浅黄色沉淀，对光敏感。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "KrF2",
+      "name": "二氟化氪",
+      "elements": [
+        9,
+        36
+      ],
+      "solubility": "缺乏可靠常温数据",
+      "note": "扩展研究化合物；身份已核对，本库未取得可用于常温水中分级的可靠数据，不写普通溶解度。",
+      "source_ids": [
+        "light_kr"
+      ]
+    },
+    {
+      "formula": "KrAuF7",
+      "name": "氟合氪六氟合金酸盐",
+      "elements": [
+        9,
+        36,
+        79
+      ],
+      "solubility": "缺乏可靠常温数据",
+      "note": "扩展研究化合物；离子组成[KrF]+[AuF6]-，总组成式KrAuF7。原始论文确认存在，未给出常温水溶解度。",
+      "source_ids": [
+        "light_krau"
+      ]
+    },
+    {
+      "formula": "RbCl",
+      "name": "氯化铷",
+      "elements": [
+        17,
+        37
+      ],
+      "solubility": "易溶",
+      "note": "扩展；常温水中易溶的铷盐。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Rb2CO3",
+      "name": "碳酸铷",
+      "elements": [
+        6,
+        8,
+        37
+      ],
+      "solubility": "易溶",
+      "note": "扩展；常温水中易溶的铷盐。",
+      "source_ids": [
+        "light_rbco"
+      ]
+    },
+    {
+      "formula": "SrCO3",
+      "name": "碳酸锶",
+      "elements": [
+        6,
+        8,
+        38
+      ],
+      "solubility": "难溶",
+      "note": "扩展；常温水中溶解量极小。不同资料的数值有差异，此处仅作定性标注。",
+      "source_ids": [
+        "light_srco"
+      ]
+    },
+    {
+      "formula": "SrCl2",
+      "name": "氯化锶",
+      "elements": [
+        17,
+        38
+      ],
+      "solubility": "易溶",
+      "note": "扩展；常见晶体含结晶水。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Y2O3",
+      "name": "氧化钇",
+      "elements": [
+        8,
+        39
+      ],
+      "solubility": "难溶",
+      "note": "扩展；水中难溶的稀土氧化物。",
+      "source_ids": [
+        "light_yo"
+      ]
+    },
+    {
+      "formula": "YCl3*6H2O",
+      "name": "六水氯化钇",
+      "elements": [
+        1,
+        8,
+        17,
+        39
+      ],
+      "solubility": "可溶",
+      "note": "扩展；水合氯化物，本库不细分数值级别。",
+      "source_ids": [
+        "light_ycl"
+      ]
+    },
+    {
+      "formula": "ZrO2",
+      "name": "二氧化锆",
+      "elements": [
+        8,
+        40
+      ],
+      "solubility": "难溶",
+      "note": "扩展；耐火陶瓷材料。",
+      "source_ids": [
+        "light_zro"
+      ]
+    },
+    {
+      "formula": "ZrOCl2*8H2O",
+      "name": "八水氯氧化锆",
+      "elements": [
+        1,
+        8,
+        17,
+        40
+      ],
+      "solubility": "可溶",
+      "note": "扩展；常见含锆水合盐，溶液存在水解平衡。",
+      "source_ids": [
+        "light_zrocl"
+      ]
+    },
+    {
+      "formula": "Nb2O5",
+      "name": "五氧化二铌",
+      "elements": [
+        8,
+        41
+      ],
+      "solubility": "难溶",
+      "note": "扩展；水中不溶。",
+      "source_ids": [
+        "light_nbo"
+      ]
+    },
+    {
+      "formula": "NbCl5",
+      "name": "五氯化铌",
+      "elements": [
+        17,
+        41
+      ],
+      "solubility": "水解",
+      "note": "扩展；接触水发生反应，不按普通水溶解度分类。",
+      "source_ids": [
+        "light_nbcl"
+      ]
+    },
+    {
+      "formula": "MoS2",
+      "name": "二硫化钼",
+      "elements": [
+        16,
+        42
+      ],
+      "solubility": "难溶",
+      "note": "扩展；层状材料，可作固体润滑剂。",
+      "source_ids": [
+        "light_mo"
+      ]
+    },
+    {
+      "formula": "Na2MoO4",
+      "name": "钼酸钠",
+      "elements": [
+        8,
+        11,
+        42
+      ],
+      "solubility": "易溶",
+      "note": "扩展；含六价钼。",
+      "source_ids": [
+        "light_mo"
+      ]
+    },
+    {
+      "formula": "NaNO3",
+      "name": "硝酸钠",
+      "elements": [
+        7,
+        8,
+        11
+      ],
+      "solubility": "易溶",
+      "note": "常见硝酸盐。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "KNO3",
+      "name": "硝酸钾",
+      "elements": [
+        7,
+        8,
+        19
+      ],
+      "solubility": "易溶",
+      "note": "常温易溶，升温时溶解量明显增加。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Na2SO4",
+      "name": "硫酸钠",
+      "elements": [
+        8,
+        11,
+        16
+      ],
+      "solubility": "易溶",
+      "note": "水合物与无水物的溶解度曲线不同。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Na2SO3",
+      "name": "亚硫酸钠",
+      "elements": [
+        8,
+        11,
+        16
+      ],
+      "solubility": "易溶",
+      "note": "在空气中可被氧化为硫酸盐。",
+      "source_ids": [
+        "light_nasulfite"
+      ]
+    },
+    {
+      "formula": "Na2S",
+      "name": "硫化钠",
+      "elements": [
+        11,
+        16
+      ],
+      "solubility": "易溶",
+      "note": "水溶液水解显碱性。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "NaAlO2",
+      "name": "偏铝酸钠",
+      "elements": [
+        8,
+        11,
+        13
+      ],
+      "solubility": "可溶",
+      "note": "中学常用写法；在水中实际存在羟基配合离子。",
+      "source_ids": [
+        "light_niosh"
+      ]
+    },
+    {
+      "formula": "MgSO4",
+      "name": "硫酸镁",
+      "elements": [
+        8,
+        12,
+        16
+      ],
+      "solubility": "易溶",
+      "note": "常见晶体为七水合物。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Al2(SO4)3",
+      "name": "硫酸铝",
+      "elements": [
+        8,
+        13,
+        16
+      ],
+      "solubility": "易溶",
+      "note": "水中存在铝离子水解平衡。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "CaCl2",
+      "name": "氯化钙",
+      "elements": [
+        17,
+        20
+      ],
+      "solubility": "易溶",
+      "note": "无水物溶于水放热。 定性参考常见水合物资料，不将其数值直接用于无水式。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "Fe(OH)2",
+      "name": "氢氧化亚铁",
+      "elements": [
+        1,
+        8,
+        26
+      ],
+      "solubility": "难溶",
+      "note": "新生成沉淀易被空气氧化。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "Fe(OH)3",
+      "name": "氢氧化铁",
+      "elements": [
+        1,
+        8,
+        26
+      ],
+      "solubility": "难溶",
+      "note": "红褐色沉淀。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "Cu(OH)2",
+      "name": "氢氧化铜",
+      "elements": [
+        1,
+        8,
+        29
+      ],
+      "solubility": "难溶",
+      "note": "蓝色沉淀，受热可分解。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "FeS",
+      "name": "硫化亚铁",
+      "elements": [
+        16,
+        26
+      ],
+      "solubility": "难溶",
+      "note": "能与非氧化性酸反应放出硫化氢。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "Zn(OH)2",
+      "name": "氢氧化锌",
+      "elements": [
+        1,
+        8,
+        30
+      ],
+      "solubility": "难溶",
+      "note": "两性氢氧化物。",
+      "source_ids": [
+        "light_rules"
+      ]
+    },
+    {
+      "formula": "P4O10",
+      "name": "十氧化四磷",
+      "elements": [
+        8,
+        15
+      ],
+      "solubility": "与水反应",
+      "note": "五氧化二磷常见分子的分子式，与足量水形成磷酸。",
+      "source_ids": [
+        "light_poxide"
+      ]
+    },
+    {
+      "formula": "KClO3",
+      "name": "氯酸钾",
+      "elements": [
+        8,
+        17,
+        19
+      ],
+      "solubility": "可溶",
+      "note": "常温水中可溶；溶解量随温度明显增加。",
+      "source_ids": [
+        "light_merck"
+      ]
+    },
+    {
+      "formula": "NaAsO2",
+      "name": "亚砷酸钠",
+      "elements": [
+        8,
+        11,
+        33
+      ],
+      "solubility": "易溶",
+      "note": "扩展；含三价砷的水溶性代表盐。",
+      "source_ids": [
+        "light_naaso"
+      ]
+    }
+  ],
+  "element_compounds": {
+    "1": [
+      "H2O",
+      "HCl",
+      "H2O2",
+      "NH3",
+      "H2SO4",
+      "HNO3"
+    ],
+    "2": [],
+    "3": [
+      "Li2CO3",
+      "LiOH"
+    ],
+    "4": [
+      "BeO",
+      "BeCl2"
+    ],
+    "5": [
+      "H3BO3",
+      "B2O3"
+    ],
+    "6": [
+      "CO2",
+      "CO",
+      "CaCO3",
+      "CH4",
+      "Na2CO3",
+      "NaHCO3"
+    ],
+    "7": [
+      "NH3",
+      "NH4Cl",
+      "HNO3",
+      "NaNO3",
+      "KNO3"
+    ],
+    "8": [
+      "H2O",
+      "CO2",
+      "Fe2O3",
+      "CaO",
+      "MgO",
+      "SiO2"
+    ],
+    "9": [
+      "NaF",
+      "CaF2"
+    ],
+    "10": [],
+    "11": [
+      "NaCl",
+      "NaOH",
+      "Na2CO3",
+      "NaHCO3",
+      "NaNO3",
+      "Na2SO4",
+      "Na2SO3",
+      "Na2S",
+      "NaAlO2"
+    ],
+    "12": [
+      "MgO",
+      "MgCl2",
+      "Mg(OH)2",
+      "MgSO4"
+    ],
+    "13": [
+      "Al2O3",
+      "AlCl3",
+      "Al(OH)3",
+      "Al2(SO4)3"
+    ],
+    "14": [
+      "SiO2",
+      "Na2SiO3",
+      "SiCl4"
+    ],
+    "15": [
+      "P2O5",
+      "Ca3(PO4)2",
+      "H3PO4",
+      "P4O10"
+    ],
+    "16": [
+      "SO2",
+      "H2SO4",
+      "CuSO4",
+      "SO3",
+      "Na2SO3",
+      "FeS"
+    ],
+    "17": [
+      "NaCl",
+      "HCl",
+      "AgCl"
+    ],
+    "18": [],
+    "19": [
+      "KCl",
+      "KOH",
+      "KMnO4",
+      "KNO3",
+      "KClO3"
+    ],
+    "20": [
+      "CaCO3",
+      "CaO",
+      "Ca(OH)2",
+      "CaSO4",
+      "CaCl2"
+    ],
+    "21": [
+      "Sc2O3",
+      "ScCl3*6H2O"
+    ],
+    "22": [
+      "TiO2",
+      "TiCl4"
+    ],
+    "23": [
+      "V2O5",
+      "VOSO4*5H2O"
+    ],
+    "24": [
+      "Cr2O3",
+      "K2CrO4"
+    ],
+    "25": [
+      "MnO2",
+      "KMnO4"
+    ],
+    "26": [
+      "Fe2O3",
+      "Fe3O4",
+      "FeCl2",
+      "FeCl3",
+      "FeSO4",
+      "Fe(OH)2",
+      "Fe(OH)3"
+    ],
+    "27": [
+      "CoCl2",
+      "CoO"
+    ],
+    "28": [
+      "NiO",
+      "NiSO4"
+    ],
+    "29": [
+      "CuO",
+      "CuSO4",
+      "CuSO4*5H2O",
+      "Cu2O",
+      "Cu(OH)2"
+    ],
+    "30": [
+      "ZnO",
+      "ZnCl2",
+      "ZnSO4",
+      "Zn(OH)2"
+    ],
+    "31": [
+      "GaAs",
+      "Ga2O3"
+    ],
+    "32": [
+      "GeO2",
+      "GeCl4"
+    ],
+    "33": [
+      "As2O3",
+      "GaAs",
+      "NaAsO2"
+    ],
+    "34": [
+      "SeO2",
+      "Na2SeO3"
+    ],
+    "35": [
+      "KBr",
+      "AgBr"
+    ],
+    "36": [
+      "KrF2",
+      "KrAuF7"
+    ],
+    "37": [
+      "RbCl",
+      "Rb2CO3"
+    ],
+    "38": [
+      "SrCO3",
+      "SrCl2"
+    ],
+    "39": [
+      "Y2O3",
+      "YCl3*6H2O"
+    ],
+    "40": [
+      "ZrO2",
+      "ZrOCl2*8H2O"
+    ],
+    "41": [
+      "Nb2O5",
+      "NbCl5"
+    ],
+    "42": [
+      "MoS2",
+      "Na2MoO4"
+    ]
+  },
+  "exceptions": {
+    "2": "氦在常温常压下没有可列出的两种普通稳定化合物；特殊高压体系不当作中学常见化合物。",
+    "10": "氖在常温常压下没有可列出的两种普通稳定化合物；不把短寿命离子或包合物冒充常规化合物。",
+    "18": "氩在常温常压下没有可列出的两种普通稳定化合物；HArF属于特殊低温研究体系，不能作为普通水溶性物质。"
+  }
+}

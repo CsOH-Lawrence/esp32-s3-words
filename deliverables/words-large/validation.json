@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-25",
+  "ui": "Words large reading layout",
+  "font_px": {
+    "main_english": [
+      44,
+      40,
+      36
+    ],
+    "chinese_prompt_and_meaning": 32,
+    "body_ipa_choices": 28,
+    "secondary_ui": 24
+  },
+  "firmware_bytes": 6124000,
+  "flash_application_offset": "0x20000",
+  "flash_hash_verified": true,
+  "configuration_file_unchanged": true,
+  "flash_wrote_only_application": true,
+  "native_lvgl_ui_checks_passed": true,
+  "native_ui_checks": [
+    "all four learning modes",
+    "all rendered label glyphs",
+    "long word wrapping",
+    "long prompt and answer scrolling",
+    "full example text above 96 bytes",
+    "wordbook and settings"
+  ],
+  "existing_engine_and_buttons_tests_passed": true,
+  "device_boot": {
+    "firmware_hash_matches": true,
+    "desktop_started": true,
+    "words_installed": true,
+    "vocabulary_words": 3851,
+    "runtime_error_detected": false,
+    "words_ui_opened_on_device": false
+  },
+  "preview_note": "Native LVGL rendering of actual UI builders with sample data; not a device photograph."
+}

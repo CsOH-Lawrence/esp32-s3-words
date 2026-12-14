@@ -1,0 +1,2984 @@
+{
+  "sources": [
+    {
+      "id": "rx_os_class",
+      "title": "OpenStax Chemistry 2e 4.2：反应分类与溶解规则",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+      "scope": "酸碱中和、沉淀、金属置换和常见盐类水溶性；具体方程由本库按原子守恒整理。"
+    },
+    {
+      "id": "rx_os_metal",
+      "title": "OpenStax Chemistry 2e 18.2：代表金属的制备",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals",
+      "scope": "熔融氯化钠电解、铝工业电解和碱性溶液中铝酸根的表示。"
+    },
+    {
+      "id": "rx_os_h",
+      "title": "OpenStax Chemistry 2e 18.5：氢及其化合物",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen",
+      "scope": "氢的氧化还原反应、金属与水/酸、合成氨。"
+    },
+    {
+      "id": "rx_os_carb",
+      "title": "OpenStax Chemistry 2e 18.6：碳酸盐",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-6-occurrence-preparation-and-properties-of-carbonates",
+      "scope": "碳酸盐与酸、热分解、碳酸氢盐和石灰石平衡。"
+    },
+    {
+      "id": "rx_os_n",
+      "title": "OpenStax Chemistry 2e 18.7：氮",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-7-occurrence-preparation-and-properties-of-nitrogen",
+      "scope": "氮氧化物、NO/NO2转化、铜与稀硝酸。"
+    },
+    {
+      "id": "rx_os_o",
+      "title": "OpenStax Chemistry 2e 18.9：氧的化合物",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-compounds-of-oxygen",
+      "scope": "氧化物、硝酸工业过程、硫氧化物及酸盐、过氧化物。"
+    },
+    {
+      "id": "rx_os_s",
+      "title": "OpenStax Chemistry 2e 18.10：硫",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-sulfur",
+      "scope": "硫的氧化还原性质；S表示硫单质的教材简式。"
+    },
+    {
+      "id": "rx_os_hal",
+      "title": "OpenStax Chemistry 2e 18.11：卤素",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+      "scope": "氯水平衡、次氯酸分解、卤素置换、氯与碱以及MnO2氧化氯离子。"
+    },
+    {
+      "id": "rx_os_tm",
+      "title": "OpenStax Chemistry 2e 19.1：过渡金属",
+      "url": "https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds",
+      "scope": "金属氧化物还原、氢氧化物和过渡金属化合物的氧化还原。"
+    },
+    {
+      "id": "rx_os_si",
+      "title": "OpenStax Chemistry 2e 18.3：类金属",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-3-structure-and-general-properties-of-the-metalloids",
+      "scope": "二氧化硅、硅、硅酸盐与四氯化硅。"
+    },
+    {
+      "id": "rx_os_electro",
+      "title": "OpenStax Chemistry 2e 17.7：电解",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis",
+      "scope": "电解水、熔融盐和水溶液电解的差别。"
+    },
+    {
+      "id": "rx_rsc_metal_acid",
+      "title": "RSC Education：金属与酸",
+      "url": "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article",
+      "scope": "镁、锌、铁与稀酸；铜与浓硝酸。只引用反应事实，不收录操作过程。"
+    },
+    {
+      "id": "rx_rsc_hydroxides",
+      "title": "RSC Education：金属离子与氢氧化钠",
+      "url": "https://edu.rsc.org/experiments/microscale-reactions-of-positive-ions-with-sodium-hydroxide/757.article",
+      "scope": "Fe(II)、Fe(III)、Cu(II)、Al(III)氢氧化物沉淀与颜色。"
+    },
+    {
+      "id": "rx_rsc_ammonia",
+      "title": "RSC Education：氨的性质",
+      "url": "https://edu.rsc.org/experiments/making-and-testing-ammonia/433.article",
+      "scope": "铵盐与碱、氨与氯化氢、氨的水溶性。"
+    },
+    {
+      "id": "rx_acs_peroxide",
+      "title": "Journal of Chemical Education：过氧化钠与水",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jchemed.4c00375",
+      "scope": "过氧化钠与水生成氢氧化钠和氧气的总反应事实。"
+    },
+    {
+      "id": "rx_reb_al",
+      "title": "Rwanda Basic Education Board：Chemistry Year Two",
+      "url": "https://elearning.reb.rw/pluginfile.php/25743/mod_resource/content/1/Chemistry%20SME%2C%20year%20II%20SB.pdf",
+      "scope": "铝与碱；Al2O3/Al(OH)3两性；溶液四羟基合铝酸根表示。"
+    },
+    {
+      "id": "rx_os_hydrocarbon",
+      "title": "OpenStax Chemistry 2e 20.1：烃",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+      "scope": "烃的燃烧、卤代、加成及结构式。"
+    },
+    {
+      "id": "rx_rsc_dehydration",
+      "title": "RSC Education：乙醇脱水生成乙烯",
+      "url": "https://edu.rsc.org/experiments/dehydration-of-ethanol-to-form-ethene/1718.article",
+      "scope": "乙醇脱水、逆向水合；溴在非水溶剂中与乙烯加成。"
+    },
+    {
+      "id": "rx_os_alcohol",
+      "title": "OpenStax Organic Chemistry 17.2：醇和酚的性质",
+      "url": "https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols",
+      "scope": "醇/酚酸性和醇盐；水溶性随结构变化。"
+    },
+    {
+      "id": "rx_os_alcohol_oxid",
+      "title": "OpenStax Organic Chemistry 17.7：醇的氧化",
+      "url": "https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols",
+      "scope": "伯醇、醛、羧酸的氧化关系。"
+    },
+    {
+      "id": "rx_goettingen_ethanal",
+      "title": "University of Göttingen：乙醇生成乙醛",
+      "url": "https://www.unterrichtsmaterialien-chemie.uni-goettingen.de/exp_neu.php?id=2137",
+      "scope": "氧化铜氧化乙醇和铜/氧化铜循环。"
+    },
+    {
+      "id": "rx_os_ester",
+      "title": "OpenStax Organic Chemistry 21.6：酯",
+      "url": "https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters",
+      "scope": "酯化可逆、酯的酸性水解与碱性水解。"
+    },
+    {
+      "id": "rx_os_bromination",
+      "title": "OpenStax Organic Chemistry 16.1：芳香亲电溴代",
+      "url": "https://openstax.org/books/organic-chemistry/pages/16-1-electrophilic-aromatic-substitution-reactions-bromination",
+      "scope": "苯溴代需要催化，与烯烃加成区别。"
+    },
+    {
+      "id": "rx_iit_phenol",
+      "title": "IIT Kanpur SATHEE：苯酚与溴水",
+      "url": "https://sathee.iitk.ac.in/neet-pyq-chapterwise/chemistry/alcohols-phenols-and-ethers/alcohols-phenols-and-ethers_ques_41/",
+      "scope": "苯酚与过量溴水生成2,4,6-三溴苯酚。"
+    },
+    {
+      "id": "rx_icsc_ethylacetate",
+      "title": "ILO/WHO ICSC 0367：乙酸乙酯",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0367.htm",
+      "scope": "20摄氏度水中溶解度8.7 g/100mL，不能与水任意混溶。"
+    },
+    {
+      "id": "rx_who_phenol",
+      "title": "WHO EHC 161：苯酚",
+      "url": "https://www.inchem.org/documents/ehc/ehc/ehc161.htm",
+      "scope": "苯酚常温水中有限溶解，溶解性随温度变化。"
+    },
+    {
+      "id": "rx_who_nitrobenzene",
+      "title": "WHO EHC 230：硝基苯",
+      "url": "https://www.inchem.org/documents/ehc/ehc/ehc230.htm",
+      "scope": "硝基苯20摄氏度水中约1.9 g/L。"
+    },
+    {
+      "id": "rx_who_dibromoethane",
+      "title": "WHO EHC 177：1,2-二溴乙烷",
+      "url": "https://www.inchem.org/documents/ehc/ehc/ehc177.htm",
+      "scope": "水中有限溶解，30摄氏度约4.3 g/L。"
+    },
+    {
+      "id": "rx_epa_bromobenzene",
+      "title": "US EPA：溴苯毒理资料物性表",
+      "url": "https://iris.epa.gov/static/pdfs/1020tr.pdf",
+      "scope": "溴苯水溶解量很低，30摄氏度约446 mg/L。"
+    },
+    {
+      "id": "rx_niosh_ethanal",
+      "title": "CDC NIOSH：乙醛",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0001.html",
+      "scope": "乙醛可与水互溶。"
+    },
+    {
+      "id": "rx_icsc_carbide",
+      "title": "ILO/WHO ICSC 0406：碳化钙",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0406.htm",
+      "scope": "与水反应，不能按普通溶解归类。"
+    },
+    {
+      "id": "rx_icsc_peroxide",
+      "title": "ILO/WHO ICSC 1606：过氧化钠",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1606.htm",
+      "scope": "与水发生化学反应。"
+    },
+    {
+      "id": "rx_noaa_sicl4",
+      "title": "NOAA CAMEO：四氯化硅",
+      "url": "https://m.cameochemicals.noaa.gov/chemical/4437",
+      "scope": "遇水水解。"
+    },
+    {
+      "id": "rx_os_nitration",
+      "title": "OpenStax Organic Chemistry 16.2：其他芳香取代",
+      "url": "https://openstax.org/books/organic-chemistry/pages/16-2-other-aromatic-substitutions",
+      "scope": "苯与硝酸的单硝化及硫酸催化作用。"
+    },
+    {
+      "id": "rx_rsc_fermentation",
+      "title": "RSC Education：葡萄糖的酵母发酵",
+      "url": "https://edu.rsc.org/experiments/fermentation-of-glucose-using-yeast-14-16-years/470.article",
+      "scope": "葡萄糖发酵生成乙醇与二氧化碳。"
+    },
+    {
+      "id": "rx_os_sucrose",
+      "title": "OpenStax Anatomy and Physiology 2e 23.7：糖的水解",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "scope": "蔗糖水解为等量葡萄糖和果糖；相同分子式不代表相同结构。"
+    },
+    {
+      "id": "rx_pep_organic",
+      "title": "人教版高中化学选择性必修3：醛的氧化与还原",
+      "url": "https://moodle.scnu.edu.cn/pluginfile.php/1332827/mod_folder/content/0/05%20%E5%8C%96%E5%AD%A6%E4%BA%BA%E6%95%99%E7%89%88%E9%80%89%E4%BF%AE%E4%B8%89.pdf?forcedownload=1",
+      "scope": "华南师范大学课程资料中的人教版教材，用于核对乙醛还原、催化氧化及碱性新制氢氧化铜反应。"
+    },
+    {
+      "id": "rx_rsc_alkenes",
+      "title": "RSC Education：烯烃教学与反应",
+      "url": "https://edu.rsc.org/cpd/everything-you-need-to-introduce-alkenes/4019525.article",
+      "scope": "乙烯溴加成和与水蒸气的可逆水合。"
+    },
+    {
+      "id": "rx_icsc_ethylene",
+      "title": "ILO/WHO ICSC 0475：乙烯",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0475.htm",
+      "scope": "水中溶解量很小；气体溶解性需考虑温度与分压。"
+    },
+    {
+      "id": "rx_icsc_ethane",
+      "title": "ILO/WHO ICSC 0266：乙烷",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics0266.htm",
+      "scope": "乙烷在水中溶解量很小。"
+    },
+    {
+      "id": "rx_icsc_acetylene",
+      "title": "ILO/WHO ICSC 0089：乙炔",
+      "url": "https://inchem.org/documents/icsc/icsc/eics0089.htm",
+      "scope": "乙炔在水中的溶解性。"
+    },
+    {
+      "id": "rx_who_chloromethane",
+      "title": "WHO CICAD 28：氯甲烷",
+      "url": "https://www.inchem.org/documents/cicads/cicads/cicad28.htm",
+      "scope": "氯甲烷为气体及其水中溶解性。"
+    },
+    {
+      "id": "rx_merck_ethoxide",
+      "title": "Merck/Sigma-Aldrich：乙醇钠产品物性",
+      "url": "https://www.sigmaaldrich.com/ER/en/product/sial/71210",
+      "scope": "乙醇钠遇水转化为乙醇和氢氧化钠，区别于单纯溶解。"
+    },
+    {
+      "id": "rx_icsc_tribromophenol",
+      "title": "ILO/WHO ICSC 1563：2,4,6-三溴苯酚",
+      "url": "https://www.inchem.org/documents/icsc/icsc/eics1563.htm",
+      "scope": "三溴苯酚在水中溶解度很小。"
+    },
+    {
+      "id": "rx_ucla_miscible",
+      "title": "UCLA Illustrated Glossary: miscible and immiscible",
+      "url": "https://www.chem.ucla.edu/~harding/IGOC/M/miscible.html",
+      "scope": "Water miscibility of ethanol and acetic acid."
+    },
+    {
+      "id": "rx_os_halohydrin",
+      "title": "OpenStax Organic Chemistry 8.3: Halohydrins from Alkenes",
+      "url": "https://openstax.org/books/organic-chemistry/pages/8-3-halohydrins-from-alkenes-addition-of-ho-x",
+      "scope": "Water competes with bromide during alkene bromination; aqueous conditions can produce bromohydrins."
+    },
+    {
+      "id": "rx_os_glucose_oxidation",
+      "title": "OpenStax Chemistry: Chapter 5 Exercises",
+      "url": "https://openstax.org/books/chemistry/pages/5-exercises",
+      "scope": "Balanced glucose oxidation equation and the distinction between the overall equation and multistep metabolism."
+    }
+  ],
+  "reactions": [
+    {
+      "equation": "2H2 + O2 -> 2H2O",
+      "condition": "点燃",
+      "explain": "氢气与氧气反应生成水。",
+      "elements": [
+        1,
+        8
+      ],
+      "level": "初中",
+      "topic": "氢与水",
+      "source_ids": [
+        "rx_os_h"
+      ]
+    },
+    {
+      "equation": "2H2O -> 2H2 + O2",
+      "condition": "通电",
+      "explain": "电解水；同温同压下氢气与氧气体积比约为 2:1。",
+      "elements": [
+        1,
+        8
+      ],
+      "level": "初中",
+      "topic": "氢与水",
+      "source_ids": [
+        "rx_os_electro"
+      ]
+    },
+    {
+      "equation": "2H2O2 -> 2H2O + O2",
+      "condition": "二氧化锰作催化剂",
+      "explain": "过氧化氢分解；二氧化锰不写作反应物。",
+      "elements": [
+        1,
+        8
+      ],
+      "level": "初中",
+      "topic": "氧气制备",
+      "source_ids": [
+        "rx_os_o"
+      ]
+    },
+    {
+      "equation": "C + O2 -> CO2",
+      "condition": "充分燃烧，点燃",
+      "explain": "碳充分燃烧生成二氧化碳。",
+      "elements": [
+        6,
+        8
+      ],
+      "level": "初中",
+      "topic": "碳及其氧化物",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ]
+    },
+    {
+      "equation": "2CO + O2 -> 2CO2",
+      "condition": "点燃",
+      "explain": "一氧化碳燃烧。",
+      "elements": [
+        6,
+        8
+      ],
+      "level": "初中",
+      "topic": "碳及其氧化物",
+      "source_ids": [
+        "rx_os_h"
+      ]
+    },
+    {
+      "equation": "CH4 + 2O2 -> CO2 + 2H2O",
+      "condition": "点燃",
+      "explain": "甲烷充分燃烧。",
+      "elements": [
+        1,
+        6,
+        8
+      ],
+      "level": "初中",
+      "topic": "有机物燃烧",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ]
+    },
+    {
+      "equation": "CaCO3 + 2HCl -> CaCl2 + H2O + CO2",
+      "condition": "碳酸钙与稀盐酸接触",
+      "explain": "碳酸盐遇酸可放出二氧化碳。",
+      "elements": [
+        1,
+        6,
+        8,
+        17,
+        20
+      ],
+      "level": "初中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ]
+    },
+    {
+      "equation": "CaCO3 -> CaO + CO2",
+      "condition": "高温",
+      "explain": "碳酸钙热分解。",
+      "elements": [
+        6,
+        8,
+        20
+      ],
+      "level": "初中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ]
+    },
+    {
+      "equation": "CaO + H2O -> Ca(OH)2",
+      "condition": "接触水",
+      "explain": "生石灰与水反应生成熟石灰，并放热。",
+      "elements": [
+        1,
+        8,
+        20
+      ],
+      "level": "初中",
+      "topic": "钙的化合物",
+      "source_ids": [
+        "rx_os_o"
+      ]
+    },
+    {
+      "equation": "CO2 + Ca(OH)2 -> CaCO3 + H2O",
+      "condition": "二氧化碳通入澄清石灰水，适量",
+      "explain": "生成碳酸钙沉淀，石灰水变浑浊。过量二氧化碳时还会继续反应。",
+      "elements": [
+        1,
+        6,
+        8,
+        20
+      ],
+      "level": "初中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ]
+    },
+    {
+      "equation": "NaOH + HCl -> NaCl + H2O",
+      "condition": "水溶液中",
+      "explain": "酸碱中和反应。",
+      "elements": [
+        1,
+        8,
+        11,
+        17
+      ],
+      "level": "初中",
+      "topic": "酸碱盐",
+      "source_ids": [
+        "rx_os_class"
+      ]
+    },
+    {
+      "equation": "Na2CO3 + 2HCl -> 2NaCl + H2O + CO2",
+      "condition": "水溶液中",
+      "explain": "碳酸钠与盐酸反应。",
+      "elements": [
+        1,
+        6,
+        8,
+        11,
+        17
+      ],
+      "level": "初中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ]
+    },
+    {
+      "equation": "NaHCO3 + HCl -> NaCl + H2O + CO2",
+      "condition": "水溶液中",
+      "explain": "碳酸氢钠与盐酸反应。",
+      "elements": [
+        1,
+        6,
+        8,
+        11,
+        17
+      ],
+      "level": "初中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ]
+    },
+    {
+      "equation": "2Mg + O2 -> 2MgO",
+      "condition": "点燃",
+      "explain": "镁燃烧生成氧化镁。",
+      "elements": [
+        8,
+        12
+      ],
+      "level": "初中",
+      "topic": "金属与氧",
+      "source_ids": [
+        "rx_os_metal"
+      ]
+    },
+    {
+      "equation": "Mg + 2HCl -> MgCl2 + H2",
+      "condition": "稀盐酸",
+      "explain": "镁与酸反应放出氢气。",
+      "elements": [
+        1,
+        12,
+        17
+      ],
+      "level": "初中",
+      "topic": "金属与酸",
+      "source_ids": [
+        "rx_rsc_metal_acid"
+      ]
+    },
+    {
+      "equation": "4Al + 3O2 -> 2Al2O3",
+      "condition": "铝与氧气接触，表面形成氧化膜",
+      "explain": "致密氧化膜可保护内部金属。",
+      "elements": [
+        8,
+        13
+      ],
+      "level": "初中",
+      "topic": "金属与氧",
+      "source_ids": [
+        "rx_os_metal"
+      ]
+    },
+    {
+      "equation": "S + O2 -> SO2",
+      "condition": "点燃",
+      "explain": "硫燃烧生成二氧化硫。",
+      "elements": [
+        8,
+        16
+      ],
+      "level": "初中",
+      "topic": "硫及其化合物",
+      "source_ids": [
+        "rx_os_s"
+      ]
+    },
+    {
+      "equation": "4P + 5O2 -> 2P2O5",
+      "condition": "点燃，氧气充足",
+      "explain": "采用初中教材常用组成式表示氧化产物。",
+      "elements": [
+        8,
+        15
+      ],
+      "level": "初中",
+      "topic": "磷与氧",
+      "source_ids": [
+        "rx_os_o"
+      ]
+    },
+    {
+      "equation": "Zn + H2SO4 -> ZnSO4 + H2",
+      "condition": "稀硫酸",
+      "explain": "锌与稀硫酸反应。",
+      "elements": [
+        1,
+        8,
+        16,
+        30
+      ],
+      "level": "初中",
+      "topic": "金属与酸",
+      "source_ids": [
+        "rx_rsc_metal_acid"
+      ]
+    },
+    {
+      "equation": "Fe + 2HCl -> FeCl2 + H2",
+      "condition": "稀盐酸",
+      "explain": "铁与稀盐酸反应生成氯化亚铁。",
+      "elements": [
+        1,
+        17,
+        26
+      ],
+      "level": "初中",
+      "topic": "金属与酸",
+      "source_ids": [
+        "rx_rsc_metal_acid"
+      ]
+    },
+    {
+      "equation": "Fe + CuSO4 -> FeSO4 + Cu",
+      "condition": "水溶液中",
+      "explain": "铁置换出铜，铁表面出现红色物质。",
+      "elements": [
+        8,
+        16,
+        26,
+        29
+      ],
+      "level": "初中",
+      "topic": "置换反应",
+      "source_ids": [
+        "rx_os_class"
+      ]
+    },
+    {
+      "equation": "3Fe + 2O2 -> Fe3O4",
+      "condition": "铁在氧气中点燃",
+      "explain": "生成四氧化三铁。",
+      "elements": [
+        8,
+        26
+      ],
+      "level": "初中",
+      "topic": "金属与氧",
+      "source_ids": [
+        "rx_os_tm"
+      ]
+    },
+    {
+      "equation": "Fe2O3 + 3CO -> 2Fe + 3CO2",
+      "condition": "高温",
+      "explain": "一氧化碳还原氧化铁。",
+      "elements": [
+        6,
+        8,
+        26
+      ],
+      "level": "初中",
+      "topic": "金属冶炼",
+      "source_ids": [
+        "rx_os_tm"
+      ]
+    },
+    {
+      "equation": "CuO + H2SO4 -> CuSO4 + H2O",
+      "condition": "稀硫酸",
+      "explain": "氧化铜与酸反应，黑色固体溶解。",
+      "elements": [
+        1,
+        8,
+        16,
+        29
+      ],
+      "level": "初中",
+      "topic": "酸碱盐",
+      "source_ids": [
+        "rx_os_class"
+      ]
+    },
+    {
+      "equation": "2Cu + O2 -> 2CuO",
+      "condition": "加热",
+      "explain": "铜在空气中加热，表面生成黑色氧化铜。",
+      "elements": [
+        8,
+        29
+      ],
+      "level": "初中",
+      "topic": "金属与氧",
+      "source_ids": [
+        "rx_os_tm"
+      ]
+    },
+    {
+      "equation": "2KMnO4 -> K2MnO4 + MnO2 + O2",
+      "condition": "加热",
+      "explain": "高锰酸钾受热分解。",
+      "elements": [
+        8,
+        19,
+        25
+      ],
+      "level": "初中",
+      "topic": "氧气制备",
+      "source_ids": [
+        "rx_os_o"
+      ]
+    },
+    {
+      "equation": "AgNO3 + NaCl -> AgCl + NaNO3",
+      "condition": "水溶液中",
+      "explain": "生成氯化银白色沉淀。",
+      "elements": [
+        7,
+        8,
+        11,
+        17,
+        47
+      ],
+      "level": "初中",
+      "topic": "沉淀与检验",
+      "source_ids": [
+        "rx_os_class"
+      ]
+    },
+    {
+      "equation": "BaCl2 + Na2SO4 -> BaSO4 + 2NaCl",
+      "condition": "水溶液中",
+      "explain": "生成硫酸钡白色沉淀。",
+      "elements": [
+        8,
+        11,
+        16,
+        17,
+        56
+      ],
+      "level": "初中",
+      "topic": "沉淀与检验",
+      "source_ids": [
+        "rx_os_class"
+      ]
+    },
+    {
+      "equation": "NH4Cl + NaOH -> NaCl + NH3 + H2O",
+      "condition": "水溶液中加热",
+      "explain": "铵盐与碱反应放出氨气。",
+      "elements": [
+        1,
+        7,
+        8,
+        11,
+        17
+      ],
+      "level": "高中",
+      "topic": "铵盐",
+      "source_ids": [
+        "rx_rsc_ammonia"
+      ]
+    },
+    {
+      "equation": "SiO2 + 2NaOH -> Na2SiO3 + H2O",
+      "condition": "加热",
+      "explain": "扩展：二氧化硅可与强碱反应。",
+      "elements": [
+        1,
+        8,
+        11,
+        14
+      ],
+      "level": "高中",
+      "topic": "硅及其化合物",
+      "source_ids": [
+        "rx_os_si"
+      ]
+    },
+    {
+      "equation": "2C + O2 -> 2CO",
+      "condition": "氧气不足，点燃",
+      "explain": "不完全燃烧可能生成一氧化碳。",
+      "level": "初中",
+      "topic": "燃烧与还原",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ],
+      "elements": [
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "CO2 + C <=> 2CO",
+      "condition": "高温",
+      "explain": "碳还原二氧化碳；高温更有利于生成CO。",
+      "level": "高中",
+      "topic": "燃烧与还原",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "C + H2O <=> CO + H2",
+      "condition": "高温，水蒸气",
+      "explain": "水煤气反应；这里的水为蒸气。",
+      "level": "高中",
+      "topic": "燃烧与还原",
+      "source_ids": [
+        "rx_os_h"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "2CuO + C -> 2Cu + CO2",
+      "condition": "高温",
+      "explain": "碳还原氧化铜的教材总反应。",
+      "level": "初中",
+      "topic": "燃烧与还原",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        6,
+        8,
+        29
+      ]
+    },
+    {
+      "equation": "CuO + CO -> Cu + CO2",
+      "condition": "加热",
+      "explain": "CO被氧化，CuO被还原。",
+      "level": "初中",
+      "topic": "燃烧与还原",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        6,
+        8,
+        29
+      ]
+    },
+    {
+      "equation": "CuO + H2 -> Cu + H2O",
+      "condition": "加热",
+      "explain": "氢气还原氧化铜，生成铜和水。",
+      "level": "初中",
+      "topic": "燃烧与还原",
+      "source_ids": [
+        "rx_os_h"
+      ],
+      "elements": [
+        1,
+        8,
+        29
+      ]
+    },
+    {
+      "equation": "2KClO3 -> 2KCl + 3O2",
+      "condition": "加热，MnO2催化",
+      "explain": "氯酸钾分解；催化剂不写入净反应式。",
+      "level": "初中",
+      "topic": "分解反应",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        17,
+        19
+      ]
+    },
+    {
+      "equation": "Ca(OH)2 + 2HCl -> CaCl2 + 2H2O",
+      "condition": "水溶液中",
+      "explain": "氢氧化钙与盐酸中和。",
+      "level": "初中",
+      "topic": "酸碱盐",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        1,
+        8,
+        17,
+        20
+      ]
+    },
+    {
+      "equation": "Na2CO3 + Ca(OH)2 -> CaCO3 + 2NaOH",
+      "condition": "水溶液中",
+      "explain": "生成碳酸钙沉淀。",
+      "level": "初中",
+      "topic": "酸碱盐",
+      "source_ids": [
+        "rx_os_carb"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11,
+        20
+      ]
+    },
+    {
+      "equation": "Na2CO3 + CaCl2 -> CaCO3 + 2NaCl",
+      "condition": "水溶液中",
+      "explain": "碳酸根与钙离子形成白色沉淀。",
+      "level": "初中",
+      "topic": "酸碱盐",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        6,
+        8,
+        11,
+        17,
+        20
+      ]
+    },
+    {
+      "equation": "CuSO4 + 2NaOH -> Cu(OH)2 + Na2SO4",
+      "condition": "水溶液中",
+      "explain": "生成蓝色氢氧化铜沉淀。",
+      "level": "初中",
+      "topic": "离子检验",
+      "source_ids": [
+        "rx_rsc_hydroxides"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        16,
+        29
+      ]
+    },
+    {
+      "equation": "FeCl3 + 3NaOH -> Fe(OH)3 + 3NaCl",
+      "condition": "水溶液中",
+      "explain": "生成红褐色氢氧化铁沉淀。",
+      "level": "初中",
+      "topic": "离子检验",
+      "source_ids": [
+        "rx_rsc_hydroxides"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        17,
+        26
+      ]
+    },
+    {
+      "equation": "FeCl2 + 2NaOH -> Fe(OH)2 + 2NaCl",
+      "condition": "水溶液中，尽量隔绝空气",
+      "explain": "初生成沉淀接近白色，接触空气易被氧化而变色。",
+      "level": "高中",
+      "topic": "铁的价态",
+      "source_ids": [
+        "rx_rsc_hydroxides"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        17,
+        26
+      ]
+    },
+    {
+      "equation": "4Fe(OH)2 + O2 + 2H2O -> 4Fe(OH)3",
+      "condition": "湿润并接触空气",
+      "explain": "亚铁氢氧化物氧化为红褐色三价铁沉淀。",
+      "level": "高中",
+      "topic": "铁的价态",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        1,
+        8,
+        26
+      ]
+    },
+    {
+      "equation": "Cu(OH)2 -> CuO + H2O",
+      "condition": "加热",
+      "explain": "蓝色氢氧化铜变成黑色氧化铜。",
+      "level": "初中",
+      "topic": "分解反应",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        1,
+        8,
+        29
+      ]
+    },
+    {
+      "equation": "Fe(OH)3 + 3HCl -> FeCl3 + 3H2O",
+      "condition": "稀盐酸",
+      "explain": "氢氧化铁沉淀被酸溶解。",
+      "level": "初中",
+      "topic": "酸碱盐",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        1,
+        8,
+        17,
+        26
+      ]
+    },
+    {
+      "equation": "Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag",
+      "condition": "水溶液中",
+      "explain": "铜置换银；体现金属活动性。",
+      "level": "初中",
+      "topic": "金属置换",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        7,
+        8,
+        29,
+        47
+      ]
+    },
+    {
+      "equation": "Zn + CuSO4 -> ZnSO4 + Cu",
+      "condition": "水溶液中；可构成锌铜原电池总反应",
+      "explain": "锌被氧化，铜离子被还原；作原电池时电子经外电路转移。",
+      "level": "高中",
+      "topic": "金属与原电池",
+      "source_ids": [
+        "rx_os_electro"
+      ],
+      "elements": [
+        8,
+        16,
+        29,
+        30
+      ]
+    },
+    {
+      "equation": "2Na + 2H2O -> 2NaOH + H2",
+      "condition": "钠与水接触",
+      "explain": "生成碱和氢气，同时放热。",
+      "level": "高中",
+      "topic": "钠及其化合物",
+      "source_ids": [
+        "rx_os_h"
+      ],
+      "elements": [
+        1,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "2Na + O2 -> Na2O2",
+      "condition": "钠在氧气中燃烧",
+      "explain": "高中常用产物表示为过氧化钠。",
+      "level": "高中",
+      "topic": "钠及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "2Na2O2 + 2H2O -> 4NaOH + O2",
+      "condition": "与水接触",
+      "explain": "过氧化钠发生反应，不是简单溶于水。",
+      "level": "高中",
+      "topic": "钠及其化合物",
+      "source_ids": [
+        "rx_acs_peroxide"
+      ],
+      "elements": [
+        1,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "2Na2O2 + 2CO2 -> 2Na2CO3 + O2",
+      "condition": "与二氧化碳反应",
+      "explain": "吸收CO2并释放O2的总反应。",
+      "level": "高中",
+      "topic": "钠及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "2NaHCO3 -> Na2CO3 + H2O + CO2",
+      "condition": "加热",
+      "explain": "碳酸氢钠受热分解。",
+      "level": "高中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "Na2CO3 + CO2 + H2O -> 2NaHCO3",
+      "condition": "碳酸钠溶液吸收二氧化碳",
+      "explain": "由正盐转为酸式盐。",
+      "level": "高中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "CaCO3 + CO2 + H2O <=> Ca(HCO3)2",
+      "condition": "水中，通入过量CO2",
+      "explain": "石灰水浑浊后继续通CO2可变澄清；形成可溶碳酸氢钙。",
+      "level": "高中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        20
+      ]
+    },
+    {
+      "equation": "Ca(HCO3)2 -> CaCO3 + H2O + CO2",
+      "condition": "加热溶液",
+      "explain": "生成碳酸钙沉淀，涉及暂时硬水和水垢。",
+      "level": "高中",
+      "topic": "碳酸盐",
+      "source_ids": [
+        "rx_os_carb"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        20
+      ]
+    },
+    {
+      "equation": "2Al + 2NaOH + 6H2O -> 2NaAl(OH)4 + 3H2",
+      "condition": "强碱水溶液",
+      "explain": "生成四羟基合铝酸盐；NaAlO2加水的写法是教材简写。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_reb_al"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        13
+      ]
+    },
+    {
+      "equation": "Al2O3 + 6HCl -> 2AlCl3 + 3H2O",
+      "condition": "盐酸，必要时加热",
+      "explain": "氧化铝与酸反应，表现碱性氧化物的一面。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_reb_al"
+      ],
+      "elements": [
+        1,
+        8,
+        13,
+        17
+      ]
+    },
+    {
+      "equation": "Al2O3 + 2NaOH + 3H2O -> 2NaAl(OH)4",
+      "condition": "热的强碱溶液",
+      "explain": "氧化铝与碱反应，表现两性。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_reb_al"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        13
+      ]
+    },
+    {
+      "equation": "Al(OH)3 + 3HCl -> AlCl3 + 3H2O",
+      "condition": "稀盐酸",
+      "explain": "氢氧化铝沉淀溶于酸。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_reb_al"
+      ],
+      "elements": [
+        1,
+        8,
+        13,
+        17
+      ]
+    },
+    {
+      "equation": "Al(OH)3 + NaOH -> NaAl(OH)4",
+      "condition": "过量强碱溶液",
+      "explain": "氢氧化铝沉淀溶于强碱。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_reb_al"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        13
+      ]
+    },
+    {
+      "equation": "AlCl3 + 3NH3 + 3H2O -> Al(OH)3 + 3NH4Cl",
+      "condition": "氨水",
+      "explain": "生成白色沉淀；一般不溶于过量氨水。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_rsc_hydroxides"
+      ],
+      "elements": [
+        1,
+        7,
+        8,
+        13,
+        17
+      ]
+    },
+    {
+      "equation": "NaAl(OH)4 + CO2 -> Al(OH)3 + NaHCO3",
+      "condition": "水溶液中，CO2过量",
+      "explain": "碱性铝酸盐溶液析出氢氧化铝。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_reb_al"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11,
+        13
+      ]
+    },
+    {
+      "equation": "2Al(OH)3 -> Al2O3 + 3H2O",
+      "condition": "加热",
+      "explain": "氢氧化铝脱水生成氧化铝。",
+      "level": "高中",
+      "topic": "铝的两性",
+      "source_ids": [
+        "rx_os_metal"
+      ],
+      "elements": [
+        1,
+        8,
+        13
+      ]
+    },
+    {
+      "equation": "Fe2O3 + 2Al -> 2Fe + Al2O3",
+      "condition": "高温",
+      "explain": "铝热反应的总式；利用铝的还原性。",
+      "level": "高中",
+      "topic": "金属冶炼",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        8,
+        13,
+        26
+      ]
+    },
+    {
+      "equation": "3Fe + 4H2O -> Fe3O4 + 4H2",
+      "condition": "高温，水蒸气",
+      "explain": "铁与蒸气反应；不能等同于铁与冷水。",
+      "level": "高中",
+      "topic": "铁的价态",
+      "source_ids": [
+        "rx_os_h"
+      ],
+      "elements": [
+        1,
+        8,
+        26
+      ]
+    },
+    {
+      "equation": "2Fe + 3Cl2 -> 2FeCl3",
+      "condition": "加热或点燃",
+      "explain": "氯气将铁氧化为三价铁。",
+      "level": "高中",
+      "topic": "铁的价态",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        17,
+        26
+      ]
+    },
+    {
+      "equation": "Fe + 2FeCl3 -> 3FeCl2",
+      "condition": "水溶液中",
+      "explain": "铁单质将三价铁还原为二价铁。",
+      "level": "高中",
+      "topic": "铁的价态",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        17,
+        26
+      ]
+    },
+    {
+      "equation": "2FeCl2 + Cl2 -> 2FeCl3",
+      "condition": "水溶液中",
+      "explain": "氯气将亚铁氧化为三价铁。",
+      "level": "高中",
+      "topic": "铁的价态",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        17,
+        26
+      ]
+    },
+    {
+      "equation": "Cu + 2FeCl3 -> CuCl2 + 2FeCl2",
+      "condition": "水溶液中",
+      "explain": "铜还原三价铁，常用于说明电路板蚀刻原理。",
+      "level": "高中",
+      "topic": "铁的价态",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        17,
+        26,
+        29
+      ]
+    },
+    {
+      "equation": "N2 + 3H2 <=> 2NH3",
+      "condition": "加热、加压、铁系催化剂",
+      "explain": "合成氨是可逆反应；催化剂不改变平衡常数。",
+      "level": "高中",
+      "topic": "氮及其化合物",
+      "source_ids": [
+        "rx_os_h"
+      ],
+      "elements": [
+        1,
+        7
+      ]
+    },
+    {
+      "equation": "4NH3 + 5O2 -> 4NO + 6H2O",
+      "condition": "加热，铂系催化剂",
+      "explain": "氨催化氧化，是工业制硝酸的重要步骤。",
+      "level": "高中",
+      "topic": "氮及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "N2 + O2 <=> 2NO",
+      "condition": "高温或放电",
+      "explain": "氮与氧生成一氧化氮。",
+      "level": "高中",
+      "topic": "氮及其化合物",
+      "source_ids": [
+        "rx_os_n"
+      ],
+      "elements": [
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "2NO + O2 -> 2NO2",
+      "condition": "常温，接触氧气",
+      "explain": "无色NO被氧化为红棕色NO2。",
+      "level": "高中",
+      "topic": "氮及其化合物",
+      "source_ids": [
+        "rx_os_n"
+      ],
+      "elements": [
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "3NO2 + H2O -> 2HNO3 + NO",
+      "condition": "无额外氧气，遇水",
+      "explain": "生成硝酸和NO；NO不代表所有氮都进入硝酸。",
+      "level": "高中",
+      "topic": "氮及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "4NO2 + O2 + 2H2O -> 4HNO3",
+      "condition": "水和氧气共同参与",
+      "explain": "有氧条件下吸收NO2的总反应。",
+      "level": "高中",
+      "topic": "氮及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "2NO2 <=> N2O4",
+      "condition": "气相平衡",
+      "explain": "红棕色NO2与近无色N2O4相互转化。",
+      "level": "高中",
+      "topic": "化学平衡",
+      "source_ids": [
+        "rx_os_n"
+      ],
+      "elements": [
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "NH3 + HCl -> NH4Cl",
+      "condition": "两种气体接触或相应水溶液中",
+      "explain": "气相接触时产生氯化铵白烟。",
+      "level": "高中",
+      "topic": "氨与铵盐",
+      "source_ids": [
+        "rx_rsc_ammonia"
+      ],
+      "elements": [
+        1,
+        7,
+        17
+      ]
+    },
+    {
+      "equation": "2NH4Cl + Ca(OH)2 -> CaCl2 + 2NH3 + 2H2O",
+      "condition": "加热",
+      "explain": "铵盐与碱生成氨、水和盐。",
+      "level": "高中",
+      "topic": "氨与铵盐",
+      "source_ids": [
+        "rx_rsc_ammonia"
+      ],
+      "elements": [
+        1,
+        7,
+        8,
+        17,
+        20
+      ]
+    },
+    {
+      "equation": "Cu + 4HNO3 -> Cu(NO3)2 + 2NO2 + 2H2O",
+      "condition": "浓硝酸",
+      "explain": "生成红棕色NO2；硝酸表现氧化性。",
+      "level": "高中",
+      "topic": "氧化性酸",
+      "source_ids": [
+        "rx_rsc_metal_acid"
+      ],
+      "elements": [
+        1,
+        7,
+        8,
+        29
+      ]
+    },
+    {
+      "equation": "3Cu + 8HNO3 -> 3Cu(NO3)2 + 2NO + 4H2O",
+      "condition": "稀硝酸",
+      "explain": "主要气态还原产物为NO，接触空气后可变棕。",
+      "level": "高中",
+      "topic": "氧化性酸",
+      "source_ids": [
+        "rx_os_n"
+      ],
+      "elements": [
+        1,
+        7,
+        8,
+        29
+      ]
+    },
+    {
+      "equation": "4HNO3 -> 4NO2 + O2 + 2H2O",
+      "condition": "光照或受热",
+      "explain": "硝酸分解生成NO2，因此浓硝酸可能显黄色。",
+      "level": "高中",
+      "topic": "氮及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "2SO2 + O2 <=> 2SO3",
+      "condition": "加热，V2O5催化",
+      "explain": "接触法制硫酸的关键可逆反应。",
+      "level": "高中",
+      "topic": "硫及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        16
+      ]
+    },
+    {
+      "equation": "SO3 + H2O -> H2SO4",
+      "condition": "与水接触",
+      "explain": "三氧化硫与水化合；工业吸收通常不直接用水。",
+      "level": "高中",
+      "topic": "硫及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        8,
+        16
+      ]
+    },
+    {
+      "equation": "SO2 + 2NaOH -> Na2SO3 + H2O",
+      "condition": "NaOH足量",
+      "explain": "生成亚硫酸钠；用量不同会影响产物。",
+      "level": "高中",
+      "topic": "硫及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        16
+      ]
+    },
+    {
+      "equation": "SO2 + NaOH -> NaHSO3",
+      "condition": "SO2过量",
+      "explain": "生成酸式盐亚硫酸氢钠。",
+      "level": "高中",
+      "topic": "硫及其化合物",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        16
+      ]
+    },
+    {
+      "equation": "SO2 + Cl2 + 2H2O -> H2SO4 + 2HCl",
+      "condition": "水溶液中",
+      "explain": "SO2表现还原性，氯气被还原。",
+      "level": "高中",
+      "topic": "氧化还原",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        8,
+        16,
+        17
+      ]
+    },
+    {
+      "equation": "2H2S + SO2 -> 3S + 2H2O",
+      "condition": "适当条件接触",
+      "explain": "不同价态的硫转化为硫单质。",
+      "level": "高中",
+      "topic": "氧化还原",
+      "source_ids": [
+        "rx_os_s"
+      ],
+      "elements": [
+        1,
+        8,
+        16
+      ]
+    },
+    {
+      "equation": "Cu + 2H2SO4 -> CuSO4 + SO2 + 2H2O",
+      "condition": "热的浓硫酸",
+      "explain": "浓硫酸作氧化剂；不能套用于冷的稀硫酸。",
+      "level": "高中",
+      "topic": "氧化性酸",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        8,
+        16,
+        29
+      ]
+    },
+    {
+      "equation": "C + 2H2SO4 -> CO2 + 2SO2 + 2H2O",
+      "condition": "热的浓硫酸",
+      "explain": "碳被氧化，硫酸中的硫被还原。",
+      "level": "高中",
+      "topic": "氧化性酸",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        16
+      ]
+    },
+    {
+      "equation": "FeS + 2HCl -> FeCl2 + H2S",
+      "condition": "稀盐酸",
+      "explain": "难溶硫化物与酸发生反应，生成H2S气体。",
+      "level": "高中",
+      "topic": "硫化物",
+      "source_ids": [
+        "rx_os_s"
+      ],
+      "elements": [
+        1,
+        16,
+        17,
+        26
+      ]
+    },
+    {
+      "equation": "H2 + Cl2 -> 2HCl",
+      "condition": "光照或点燃",
+      "explain": "氢气与氯气化合。",
+      "level": "高中",
+      "topic": "卤素",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        17
+      ]
+    },
+    {
+      "equation": "Cl2 + H2O <=> HCl + HClO",
+      "condition": "氯气溶于水",
+      "explain": "氯水是多种物质共存的平衡体系。",
+      "level": "高中",
+      "topic": "卤素",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        8,
+        17
+      ]
+    },
+    {
+      "equation": "2HClO -> 2HCl + O2",
+      "condition": "光照",
+      "explain": "次氯酸分解，氯水性质随保存条件改变。",
+      "level": "高中",
+      "topic": "卤素",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        8,
+        17
+      ]
+    },
+    {
+      "equation": "Cl2 + 2NaOH -> NaCl + NaClO + H2O",
+      "condition": "冷的稀NaOH溶液",
+      "explain": "氯发生歧化；高温浓碱时产物不同。",
+      "level": "高中",
+      "topic": "卤素",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        17
+      ]
+    },
+    {
+      "equation": "2Cl2 + 2Ca(OH)2 -> CaCl2 + Ca(ClO)2 + 2H2O",
+      "condition": "氯气与消石灰反应",
+      "explain": "漂白粉主要成分的教材简化总式。",
+      "level": "高中",
+      "topic": "卤素",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        8,
+        17,
+        20
+      ]
+    },
+    {
+      "equation": "Cl2 + 2KBr -> 2KCl + Br2",
+      "condition": "水溶液中",
+      "explain": "氯置换溴，体现卤素氧化性强弱。",
+      "level": "高中",
+      "topic": "卤素置换",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        17,
+        19,
+        35
+      ]
+    },
+    {
+      "equation": "Cl2 + 2KI -> 2KCl + I2",
+      "condition": "水溶液中",
+      "explain": "氯置换碘。",
+      "level": "高中",
+      "topic": "卤素置换",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        17,
+        19,
+        53
+      ]
+    },
+    {
+      "equation": "Br2 + 2KI -> 2KBr + I2",
+      "condition": "水溶液中",
+      "explain": "溴置换碘。",
+      "level": "高中",
+      "topic": "卤素置换",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        19,
+        35,
+        53
+      ]
+    },
+    {
+      "equation": "MnO2 + 4HCl -> MnCl2 + Cl2 + 2H2O",
+      "condition": "浓盐酸，加热",
+      "explain": "MnO2作氧化剂；稀盐酸不能简单替代。",
+      "level": "高中",
+      "topic": "卤素",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        8,
+        17,
+        25
+      ]
+    },
+    {
+      "equation": "2NaCl + 2H2O -> 2NaOH + H2 + Cl2",
+      "condition": "电解饱和食盐水，隔离电极产物",
+      "explain": "氯碱工业总反应；水溶液不能电解得到钠。",
+      "level": "高中",
+      "topic": "电解",
+      "source_ids": [
+        "rx_os_electro"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        17
+      ]
+    },
+    {
+      "equation": "2NaCl -> 2Na + Cl2",
+      "condition": "电解熔融NaCl",
+      "explain": "与食盐水电解的产物不同。",
+      "level": "高中",
+      "topic": "电解",
+      "source_ids": [
+        "rx_os_metal"
+      ],
+      "elements": [
+        11,
+        17
+      ]
+    },
+    {
+      "equation": "2Al2O3 + 3C -> 4Al + 3CO2",
+      "condition": "熔融冰晶石体系中电解，碳阳极",
+      "explain": "工业总式包含碳阳极消耗；阴极析出铝。",
+      "level": "高中",
+      "topic": "电解与冶炼",
+      "source_ids": [
+        "rx_os_metal"
+      ],
+      "elements": [
+        6,
+        8,
+        13
+      ]
+    },
+    {
+      "equation": "CuCl2 -> Cu + Cl2",
+      "condition": "电解CuCl2水溶液，惰性电极",
+      "explain": "阴极析铜，阳极产生氯气。",
+      "level": "高中",
+      "topic": "电解",
+      "source_ids": [
+        "rx_os_electro"
+      ],
+      "elements": [
+        17,
+        29
+      ]
+    },
+    {
+      "equation": "SiO2 + 2C -> Si + 2CO",
+      "condition": "高温",
+      "explain": "碳热还原制粗硅的总反应。",
+      "level": "高中",
+      "topic": "硅及其化合物",
+      "source_ids": [
+        "rx_os_si"
+      ],
+      "elements": [
+        6,
+        8,
+        14
+      ]
+    },
+    {
+      "equation": "Si + 2Cl2 -> SiCl4",
+      "condition": "加热",
+      "explain": "粗硅可转化为较易分离的氯化物。",
+      "level": "高中",
+      "topic": "硅及其化合物",
+      "source_ids": [
+        "rx_os_si"
+      ],
+      "elements": [
+        14,
+        17
+      ]
+    },
+    {
+      "equation": "SiCl4 + 2H2 -> Si + 4HCl",
+      "condition": "高温",
+      "explain": "氢还原四氯化硅；属于硅提纯原理之一。",
+      "level": "高中",
+      "topic": "硅及其化合物",
+      "source_ids": [
+        "rx_os_si"
+      ],
+      "elements": [
+        1,
+        14,
+        17
+      ]
+    },
+    {
+      "equation": "Na2SiO3 + 2HCl -> H2SiO3 + 2NaCl",
+      "condition": "水溶液中",
+      "explain": "析出硅酸凝胶；H2SiO3是教材对水合二氧化硅的简化表示。",
+      "level": "高中",
+      "topic": "硅及其化合物",
+      "source_ids": [
+        "rx_os_si"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        14,
+        17
+      ]
+    },
+    {
+      "equation": "CH4 + Cl2 -> CH3Cl + HCl",
+      "condition": "光照",
+      "explain": "甲烷取代反应的第一步；还可能继续取代，实际常有混合产物。",
+      "level": "高中",
+      "topic": "烃的反应",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ],
+      "elements": [
+        1,
+        6,
+        17
+      ]
+    },
+    {
+      "equation": "C2H4 + H2 -> C2H6",
+      "condition": "加热，金属催化剂",
+      "explain": "碳碳双键加氢，生成乙烷。",
+      "level": "高中",
+      "topic": "烃的加成",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ],
+      "elements": [
+        1,
+        6
+      ]
+    },
+    {
+      "equation": "C2H4 + Br2 -> C2H4Br2",
+      "condition": "溴的非水溶液中",
+      "explain": "加成生成1,2-二溴乙烷；在水中可伴随生成溴醇。",
+      "level": "高中",
+      "topic": "烃的加成",
+      "source_ids": [
+        "rx_rsc_alkenes",
+        "rx_os_halohydrin"
+      ],
+      "elements": [
+        1,
+        6,
+        35
+      ]
+    },
+    {
+      "equation": "C2H4 + H2O <=> C2H5OH",
+      "condition": "酸性催化剂、加热和加压",
+      "explain": "乙烯水合制乙醇，是可逆反应。",
+      "level": "高中",
+      "topic": "烃的加成",
+      "source_ids": [
+        "rx_rsc_alkenes"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "C2H2 + 2H2 -> C2H6",
+      "condition": "加热，催化剂，氢气足量",
+      "explain": "乙炔完全加氢生成乙烷。",
+      "level": "高中",
+      "topic": "烃的加成",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ],
+      "elements": [
+        1,
+        6
+      ]
+    },
+    {
+      "equation": "CaC2 + 2H2O -> C2H2 + Ca(OH)2",
+      "condition": "与水接触",
+      "explain": "碳化钙与水反应生成乙炔。",
+      "level": "高中",
+      "topic": "烃与无机物",
+      "source_ids": [
+        "rx_icsc_carbide"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        20
+      ]
+    },
+    {
+      "equation": "C6H6 + Br2 -> C6H5Br + HBr",
+      "condition": "铁或FeBr3催化",
+      "explain": "苯发生取代，生成溴苯，不是双键加成。",
+      "level": "高中",
+      "topic": "苯的取代",
+      "source_ids": [
+        "rx_os_bromination"
+      ],
+      "elements": [
+        1,
+        6,
+        35
+      ]
+    },
+    {
+      "equation": "C6H6 + HNO3 -> C6H5NO2 + H2O",
+      "condition": "浓硫酸催化，适当加热",
+      "explain": "苯的单硝化反应，生成硝基苯。",
+      "level": "高中",
+      "topic": "苯的取代",
+      "source_ids": [
+        "rx_os_nitration"
+      ],
+      "elements": [
+        1,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "equation": "2C2H5OH + 2Na -> 2C2H5ONa + H2",
+      "condition": "无水乙醇",
+      "explain": "羟基氢被钠取代，生成乙醇钠。",
+      "level": "高中",
+      "topic": "醇的反应",
+      "source_ids": [
+        "rx_os_alcohol"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "C2H5OH + 3O2 -> 2CO2 + 3H2O",
+      "condition": "充分燃烧，点燃",
+      "explain": "乙醇完全燃烧的总反应。",
+      "level": "初中",
+      "topic": "有机物燃烧",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "2C2H5OH + O2 -> 2CH3CHO + 2H2O",
+      "condition": "加热，铜或银催化",
+      "explain": "乙醇催化氧化成乙醛；不是完全燃烧。",
+      "level": "高中",
+      "topic": "醇与醛",
+      "source_ids": [
+        "rx_goettingen_ethanal"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "C2H5OH -> C2H4 + H2O",
+      "condition": "脱水催化剂、加热",
+      "explain": "乙醇脱水生成乙烯；条件不同也可生成醚。",
+      "level": "高中",
+      "topic": "醇的反应",
+      "source_ids": [
+        "rx_rsc_dehydration"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "CH3CHO + H2 -> C2H5OH",
+      "condition": "加热，镍等催化剂",
+      "explain": "乙醛羰基加氢，生成乙醇。",
+      "level": "高中",
+      "topic": "醇与醛",
+      "source_ids": [
+        "rx_pep_organic"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "2CH3CHO + O2 -> 2CH3COOH",
+      "condition": "适当催化条件",
+      "explain": "乙醛继续氧化成乙酸。",
+      "level": "高中",
+      "topic": "醛与羧酸",
+      "source_ids": [
+        "rx_pep_organic"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "CH3CHO + 2Cu(OH)2 + NaOH -> CH3COONa + Cu2O + 3H2O",
+      "condition": "新制氢氧化铜，碱性，加热",
+      "explain": "醛基被氧化，生成砖红色Cu2O；碱性产物写乙酸盐。",
+      "level": "高中",
+      "topic": "醛的检验",
+      "source_ids": [
+        "rx_pep_organic"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11,
+        29
+      ]
+    },
+    {
+      "equation": "CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O",
+      "condition": "酸催化，加热",
+      "explain": "乙酸与乙醇酯化生成乙酸乙酯，可逆。",
+      "level": "高中",
+      "topic": "酯化与水解",
+      "source_ids": [
+        "rx_os_ester"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH",
+      "condition": "NaOH水溶液，加热",
+      "explain": "酯的碱性水解生成羧酸盐和醇。",
+      "level": "高中",
+      "topic": "酯化与水解",
+      "source_ids": [
+        "rx_os_ester"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "C6H5OH + NaOH -> C6H5ONa + H2O",
+      "condition": "水溶液中",
+      "explain": "苯酚具有弱酸性，可与强碱形成苯酚钠。",
+      "level": "高中",
+      "topic": "酚的反应",
+      "source_ids": [
+        "rx_os_alcohol"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "equation": "C6H5OH + 3Br2 -> C6H2Br3OH + 3HBr",
+      "condition": "过量溴水",
+      "explain": "生成2,4,6-三溴苯酚白色沉淀。",
+      "level": "高中",
+      "topic": "酚的反应",
+      "source_ids": [
+        "rx_iit_phenol"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        35
+      ]
+    },
+    {
+      "equation": "C6H12O6 -> 2C2H5OH + 2CO2",
+      "condition": "酵母酶作用，适宜温度，缺氧",
+      "explain": "葡萄糖酒精发酵的总式。",
+      "level": "高中",
+      "topic": "糖类",
+      "source_ids": [
+        "rx_rsc_fermentation"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "C6H12O6 + 6O2 -> 6CO2 + 6H2O",
+      "condition": "有氧呼吸，酶参与",
+      "explain": "葡萄糖氧化的总式；细胞内分多步释放能量。",
+      "level": "高中",
+      "topic": "糖类",
+      "source_ids": [
+        "rx_os_glucose_oxidation"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "equation": "C12H22O11 + H2O -> 2C6H12O6",
+      "condition": "稀酸催化加热，或蔗糖酶",
+      "explain": "蔗糖水解生成葡萄糖与果糖各一份；两者分子式相同、结构不同。",
+      "level": "高中",
+      "topic": "糖类",
+      "source_ids": [
+        "rx_os_sucrose"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    }
+  ],
+  "extra_compounds": [
+    {
+      "formula": "CH3Cl",
+      "name": "氯甲烷",
+      "solubility": "微溶",
+      "note": "常温为气体，水中溶解量随温度与分压变化。",
+      "source_ids": [
+        "rx_who_chloromethane"
+      ],
+      "elements": [
+        1,
+        6,
+        17
+      ]
+    },
+    {
+      "formula": "C2H4",
+      "name": "乙烯",
+      "solubility": "微溶",
+      "note": "水中只溶解少量，气体溶解量与温度、分压有关。",
+      "source_ids": [
+        "rx_icsc_ethylene"
+      ],
+      "elements": [
+        1,
+        6
+      ]
+    },
+    {
+      "formula": "C2H6",
+      "name": "乙烷",
+      "solubility": "难溶",
+      "note": "水中溶解量很小；气体溶解量受温度和分压影响。",
+      "source_ids": [
+        "rx_icsc_ethane"
+      ],
+      "elements": [
+        1,
+        6
+      ]
+    },
+    {
+      "formula": "C2H2",
+      "name": "乙炔",
+      "solubility": "微溶",
+      "note": "能溶解少量；气体溶解量受温度和分压影响。",
+      "source_ids": [
+        "rx_icsc_acetylene"
+      ],
+      "elements": [
+        1,
+        6
+      ]
+    },
+    {
+      "formula": "C2H4Br2",
+      "name": "1,2-二溴乙烷",
+      "solubility": "微溶",
+      "note": "常温下与水不任意混溶。",
+      "source_ids": [
+        "rx_who_dibromoethane"
+      ],
+      "elements": [
+        1,
+        6,
+        35
+      ]
+    },
+    {
+      "formula": "C2H5OH",
+      "name": "乙醇",
+      "solubility": "互溶",
+      "note": "可与水按任意比例混合。",
+      "source_ids": [
+        "rx_ucla_miscible"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "formula": "CaC2",
+      "name": "碳化钙（电石主要成分）",
+      "solubility": "与水反应",
+      "note": "生成乙炔和氢氧化钙，不能按普通溶解解释。",
+      "source_ids": [
+        "rx_icsc_carbide"
+      ],
+      "elements": [
+        6,
+        20
+      ]
+    },
+    {
+      "formula": "C6H6",
+      "name": "苯",
+      "solubility": "微溶",
+      "note": "常温下在水中溶解很少，通常出现分层。",
+      "source_ids": [
+        "rx_os_hydrocarbon"
+      ],
+      "elements": [
+        1,
+        6
+      ]
+    },
+    {
+      "formula": "C6H5Br",
+      "name": "溴苯",
+      "solubility": "微溶",
+      "note": "水中溶解量很小，不与水任意混溶。",
+      "source_ids": [
+        "rx_epa_bromobenzene"
+      ],
+      "elements": [
+        1,
+        6,
+        35
+      ]
+    },
+    {
+      "formula": "C6H5NO2",
+      "name": "硝基苯",
+      "solubility": "微溶",
+      "note": "常温下水中溶解量很小，不与水任意混溶。",
+      "source_ids": [
+        "rx_who_nitrobenzene"
+      ],
+      "elements": [
+        1,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "formula": "C2H5ONa",
+      "name": "乙醇钠",
+      "solubility": "与水反应",
+      "note": "与水生成乙醇和氢氧化钠。",
+      "source_ids": [
+        "rx_merck_ethoxide"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "formula": "CH3CHO",
+      "name": "乙醛",
+      "solubility": "互溶",
+      "note": "可与水混溶；易挥发，水中存在水合平衡。",
+      "source_ids": [
+        "rx_niosh_ethanal"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "formula": "CH3COOH",
+      "name": "乙酸（醋酸）",
+      "solubility": "互溶",
+      "note": "与水任意比例混合，水溶液中部分电离。",
+      "source_ids": [
+        "rx_ucla_miscible"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "formula": "CH3COONa",
+      "name": "乙酸钠",
+      "solubility": "易溶",
+      "note": "溶液因乙酸根水解而呈碱性。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "formula": "Cu2O",
+      "name": "氧化亚铜",
+      "solubility": "难溶",
+      "note": "常温水中溶解极少；醛基检验常生成砖红色沉淀。",
+      "source_ids": [
+        "rx_pep_organic"
+      ],
+      "elements": [
+        8,
+        29
+      ]
+    },
+    {
+      "formula": "CH3COOC2H5",
+      "name": "乙酸乙酯",
+      "solubility": "可溶",
+      "note": "有限溶解，不任意混溶；20摄氏度约8.7克/100毫升水。",
+      "source_ids": [
+        "rx_icsc_ethylacetate"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "formula": "C6H5OH",
+      "name": "苯酚",
+      "solubility": "可溶",
+      "note": "常温有限溶解，不任意混溶；升温可显著改变互溶性。",
+      "source_ids": [
+        "rx_who_phenol"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "formula": "C6H5ONa",
+      "name": "苯酚钠",
+      "solubility": "可溶",
+      "note": "钠盐可进入水相；水解使溶液呈碱性。",
+      "source_ids": [
+        "rx_os_alcohol"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "formula": "C6H2Br3OH",
+      "name": "2,4,6-三溴苯酚",
+      "solubility": "难溶",
+      "note": "水中溶解量很小，常形成白色沉淀；碱性条件会改变溶解性。",
+      "source_ids": [
+        "rx_icsc_tribromophenol"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        35
+      ]
+    },
+    {
+      "formula": "C6H12O6",
+      "name": "葡萄糖/果糖（同分子式异构体）",
+      "solubility": "易溶",
+      "note": "两种糖都易溶；本库发酵、呼吸指葡萄糖，蔗糖水解产物为二者各一份。",
+      "source_ids": [
+        "rx_os_sucrose"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "formula": "C12H22O11",
+      "name": "蔗糖",
+      "solubility": "易溶",
+      "note": "此处特指蔗糖；其他糖也可能具有相同分子式。",
+      "source_ids": [
+        "rx_os_sucrose"
+      ],
+      "elements": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "formula": "Ca(HCO3)2",
+      "name": "碳酸氢钙",
+      "solubility": "可溶",
+      "note": "通常以水溶液存在，加热或失去二氧化碳时可析出碳酸钙。",
+      "source_ids": [
+        "rx_os_carb"
+      ],
+      "elements": [
+        1,
+        6,
+        8,
+        20
+      ]
+    },
+    {
+      "formula": "NaAl(OH)4",
+      "name": "四羟基合铝酸钠",
+      "solubility": "可溶",
+      "note": "碱性水溶液中稳定；旧教材常用偏铝酸钠形式简写。",
+      "source_ids": [
+        "rx_reb_al"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        13
+      ]
+    },
+    {
+      "formula": "Fe(OH)2",
+      "name": "氢氧化亚铁",
+      "solubility": "难溶",
+      "note": "沉淀接触空气易被氧化，颜色逐渐变化。",
+      "source_ids": [
+        "rx_rsc_hydroxides"
+      ],
+      "elements": [
+        1,
+        8,
+        26
+      ]
+    },
+    {
+      "formula": "Fe(OH)3",
+      "name": "氢氧化铁",
+      "solubility": "难溶",
+      "note": "常呈红褐色沉淀；实际水合氧化铁结构可能更复杂。",
+      "source_ids": [
+        "rx_rsc_hydroxides"
+      ],
+      "elements": [
+        1,
+        8,
+        26
+      ]
+    },
+    {
+      "formula": "Cu(OH)2",
+      "name": "氢氧化铜",
+      "solubility": "难溶",
+      "note": "蓝色沉淀；溶于酸属于反应，不等于易溶于水。",
+      "source_ids": [
+        "rx_rsc_hydroxides"
+      ],
+      "elements": [
+        1,
+        8,
+        29
+      ]
+    },
+    {
+      "formula": "Cu(NO3)2",
+      "name": "硝酸铜",
+      "solubility": "易溶",
+      "note": "水溶液通常呈蓝色。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        7,
+        8,
+        29
+      ]
+    },
+    {
+      "formula": "CuCl2",
+      "name": "氯化铜",
+      "solubility": "易溶",
+      "note": "颜色受浓度及氯离子配位影响。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        17,
+        29
+      ]
+    },
+    {
+      "formula": "Na2O2",
+      "name": "过氧化钠",
+      "solubility": "与水反应",
+      "note": "生成氢氧化钠与氧气，不是单纯溶解。",
+      "source_ids": [
+        "rx_icsc_peroxide"
+      ],
+      "elements": [
+        8,
+        11
+      ]
+    },
+    {
+      "formula": "Na2SO3",
+      "name": "亚硫酸钠",
+      "solubility": "可溶",
+      "note": "水溶液呈碱性，可逐渐被空气中的氧氧化。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        11,
+        16
+      ]
+    },
+    {
+      "formula": "NaHSO3",
+      "name": "亚硫酸氢钠",
+      "solubility": "易溶",
+      "note": "水中有亚硫酸氢根等平衡，酸化可释放二氧化硫。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        1,
+        8,
+        11,
+        16
+      ]
+    },
+    {
+      "formula": "NaClO",
+      "name": "次氯酸钠",
+      "solubility": "可溶",
+      "note": "通常以碱性水溶液存在，酸碱条件影响存在形式。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        11,
+        17
+      ]
+    },
+    {
+      "formula": "Ca(ClO)2",
+      "name": "次氯酸钙",
+      "solubility": "可溶",
+      "note": "商品漂白粉是混合物，不可与纯次氯酸钙完全等同。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        17,
+        20
+      ]
+    },
+    {
+      "formula": "HClO",
+      "name": "次氯酸",
+      "solubility": "溶于水",
+      "note": "主要存在于水溶液中，易分解；不是常规固体溶解度。",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        8,
+        17
+      ]
+    },
+    {
+      "formula": "FeS",
+      "name": "硫化亚铁",
+      "solubility": "难溶",
+      "note": "可与稀酸反应产生硫化氢。",
+      "source_ids": [
+        "rx_os_s"
+      ],
+      "elements": [
+        16,
+        26
+      ]
+    },
+    {
+      "formula": "MnCl2",
+      "name": "氯化锰",
+      "solubility": "易溶",
+      "note": "常见水合盐亦可溶于水。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        17,
+        25
+      ]
+    },
+    {
+      "formula": "NO",
+      "name": "一氧化氮",
+      "solubility": "微溶",
+      "note": "水中溶解很少，接触空气容易氧化为二氧化氮。",
+      "source_ids": [
+        "rx_os_n"
+      ],
+      "elements": [
+        7,
+        8
+      ]
+    },
+    {
+      "formula": "NO2",
+      "name": "二氧化氮",
+      "solubility": "与水反应",
+      "note": "发生氧化还原，产物受氧气是否存在等条件影响。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        7,
+        8
+      ]
+    },
+    {
+      "formula": "N2O4",
+      "name": "四氧化二氮",
+      "solubility": "与水反应",
+      "note": "与二氧化氮存在平衡，遇水不能只视为物理溶解。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        7,
+        8
+      ]
+    },
+    {
+      "formula": "SO3",
+      "name": "三氧化硫",
+      "solubility": "与水反应",
+      "note": "水合生成硫酸。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        16
+      ]
+    },
+    {
+      "formula": "H2S",
+      "name": "硫化氢",
+      "solubility": "可溶",
+      "note": "气体溶解量受温度与分压影响，水溶液为弱酸。",
+      "source_ids": [
+        "rx_os_s"
+      ],
+      "elements": [
+        1,
+        16
+      ]
+    },
+    {
+      "formula": "SiCl4",
+      "name": "四氯化硅",
+      "solubility": "遇水水解",
+      "note": "形成含水二氧化硅与氯化氢，不是简单溶解。",
+      "source_ids": [
+        "rx_noaa_sicl4"
+      ],
+      "elements": [
+        14,
+        17
+      ]
+    },
+    {
+      "formula": "H2SiO3",
+      "name": "硅酸（中学简式）",
+      "solubility": "难溶",
+      "note": "常用此式表示硅酸凝胶；实际为含水二氧化硅体系。",
+      "source_ids": [
+        "rx_os_si"
+      ],
+      "elements": [
+        1,
+        8,
+        14
+      ]
+    },
+    {
+      "formula": "KClO3",
+      "name": "氯酸钾",
+      "solubility": "可溶",
+      "note": "溶解度随温度变化明显。",
+      "source_ids": [
+        "rx_os_o"
+      ],
+      "elements": [
+        8,
+        17,
+        19
+      ]
+    },
+    {
+      "formula": "K2MnO4",
+      "name": "锰酸钾",
+      "solubility": "可溶",
+      "note": "绿色；强碱性有利于稳定，条件变化可发生歧化。",
+      "source_ids": [
+        "rx_os_tm"
+      ],
+      "elements": [
+        8,
+        19,
+        25
+      ]
+    },
+    {
+      "formula": "Na2SO4",
+      "name": "硫酸钠",
+      "solubility": "易溶",
+      "note": "钠盐通常可溶。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        8,
+        11,
+        16
+      ]
+    },
+    {
+      "formula": "NaNO3",
+      "name": "硝酸钠",
+      "solubility": "易溶",
+      "note": "硝酸盐通常可溶。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "formula": "KBr",
+      "name": "溴化钾",
+      "solubility": "易溶",
+      "note": "可溶性钾盐，溶液通常无色。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        19,
+        35
+      ]
+    },
+    {
+      "formula": "KI",
+      "name": "碘化钾",
+      "solubility": "易溶",
+      "note": "可溶性钾盐；碘离子可被较强氧化剂氧化。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        19,
+        53
+      ]
+    },
+    {
+      "formula": "KCl",
+      "name": "氯化钾",
+      "solubility": "易溶",
+      "note": "钾盐通常可溶。",
+      "source_ids": [
+        "rx_os_class"
+      ],
+      "elements": [
+        17,
+        19
+      ]
+    },
+    {
+      "formula": "HBr",
+      "name": "溴化氢",
+      "solubility": "易溶",
+      "note": "溶于水形成氢溴酸。",
+      "source_ids": [
+        "rx_os_hal"
+      ],
+      "elements": [
+        1,
+        35
+      ]
+    }
+  ]
+}

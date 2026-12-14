@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-25",
+  "apps_added": [
+    "Calculator",
+    "Equations",
+    "Graph"
+  ],
+  "words_keys": {
+    "GPIO0": "previous option / scroll up",
+    "GPIO18": "next option / scroll down",
+    "GPIO16_active_high": "submit / continue"
+  },
+  "firmware_bytes": 6166704,
+  "application_offset": "0x20000",
+  "partition_table_changed": false,
+  "configuration_file_unchanged": true,
+  "flash_verified": true,
+  "native_words_ui_passed": true,
+  "native_math_ui_passed": true,
+  "engine_tests_passed": true,
+  "preview_note": "Actual LVGL UI rendered offscreen with sample data, not a device photograph.",
+  "device_boot": {
+    "firmware_hash_matches": true,
+    "desktop_started": true,
+    "installed_apps": {
+      "Squareline": 3,
+      "Calculator": 4,
+      "Equations": 5,
+      "Graph": 6,
+      "Words": 7,
+      "Blocks": 8
+    },
+    "vocabulary_words": 3851,
+    "runtime_error_detected": false,
+    "passed": true
+  },
+  "implicit_multiplication_tested": true,
+  "automatic_y_range_tested": true,
+  "manual_y_range_and_fit_button_tested": true,
+  "example_expression": "x^2+3x-7",
+  "example_vertex": [
+    -1.5,
+    -9.25
+  ],
+  "example_vertex_visible_in_native_ui": true
+}

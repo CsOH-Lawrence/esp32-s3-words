@@ -1,0 +1,44 @@
+{
+  "font_checks": [
+    {
+      "font_px": 28,
+      "glyphs_including_reserved": 2887,
+      "bounds_validated": true
+    },
+    {
+      "font_px": 32,
+      "glyphs_including_reserved": 2887,
+      "bounds_validated": true
+    }
+  ],
+  "files": [
+    {
+      "name": "CN28.BIN",
+      "bytes": 954629,
+      "zlib_bytes": 465300,
+      "crc32": "d1aaeaa5",
+      "sha256": "7e8a6a9c0e66a16a26611ad5b0eb7e36da1f76a474ca7cc9a332a8d7a7c575a8"
+    },
+    {
+      "name": "CN32.BIN",
+      "bytes": 1247790,
+      "zlib_bytes": 549222,
+      "crc32": "13109be9",
+      "sha256": "f8974389e883672eb28719e5b0fe93cd86719324d01ac7c07926192fce0dc9da"
+    },
+    {
+      "name": "WORDS.GZ",
+      "bytes": 252200,
+      "zlib_bytes": 252088,
+      "crc32": "8ce312c7",
+      "sha256": "0b902362447fa48f7377f8e45ce6c2513e0c5c6fa76dd38cd713587d5786fbc6"
+    },
+    {
+      "name": "SCIENCE.SCI",
+      "bytes": 42861,
+      "zlib_bytes": 40838,
+      "crc32": "64071482",
+      "sha256": "8bb4726fdd46107523c835d79db93fd27b20c0128280c5643add382738f4af2b"
+    }
+  ]
+}

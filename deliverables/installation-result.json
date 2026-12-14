@@ -1,0 +1,55 @@
+{
+  "installed_at": "2026-10-23T21:51:09+08:00",
+  "target": "ESP32-S3-Touch-AMOLED-2.16 / COM4 / 480x480",
+  "user_approval": "允许更换成带游戏的新桌面",
+  "project": "phone_s3_blocks_demo",
+  "apps": [
+    "Blocks",
+    "Squareline"
+  ],
+  "firmware_bytes": 2629936,
+  "firmware_sha256": "6c9910d42caa9151e65fe7dfcbcb2a0ae7400f6882559c12288ac2be726ea363",
+  "write_offset": "0x20000",
+  "erase_end_inclusive": "0x2A2FFF",
+  "flash_verified": true,
+  "flash_verification": "esptool 5.6.0 write-flash completed with Hash of data verified; exit code 0",
+  "boot_verified": true,
+  "boot_checks": [
+    "Project name:     phone_s3_blocks_demo",
+    "Touch input device registered successfully",
+    "Backlight on",
+    "Install app: Blocks",
+    "Install app: Squareline",
+    "Ready: BOOT(GPIO0)=LEFT, KEY3(GPIO18)=RIGHT, PWR(GPIO16 HIGH)=ROTATE",
+    "Idle levels: GPIO0=1 GPIO18=1 GPIO16=0",
+    "Returned from app_main()"
+  ],
+  "observation_seconds": 15,
+  "panic_or_reboot_loop_observed": false,
+  "physical_screen_observed": false,
+  "touch_gameplay_tested": false,
+  "backup_file": ".device-backups/2026-10-23/original-factory-with-buttons-write-window.bin",
+  "backup_bytes": 2633728,
+  "backup_sha256": "37debc21b130b853a8d6d6cc62cfe01cb64ac77577a3971214a88be25c75010f",
+  "backup_scope": "All sectors cumulatively overwritten by desktop installation and button update; not whole-device backup",
+  "other_flash_regions_written": false,
+  "original_apps": "Original Settings/music/video/etc unavailable in this replacement desktop",
+  "restore_instructions": "RESTORE-DESKTOP.md",
+  "boot_log": ".device-backups/2026-10-23/game-desktop-buttons-boot.log",
+  "game_version": "1.1.0",
+  "update_authorization": "用户要求将三个实体按键用于左右移动和旋转",
+  "elf_sha256": "538f0b9fc96b7159fbba64086980bb5a1153768bff4c18fd5f7233220a322559",
+  "button_mapping": {
+    "BOOT_GPIO0": "left",
+    "KEY3_GPIO18": "right",
+    "PWR_SYS_OUT_GPIO16": "rotate"
+  },
+  "button_filter_tests": "PASS: debounce, hold repeat, one-shot rotation, pause/resume, opposite directions, uint32 rollover and game movement",
+  "gpio_idle_levels": {
+    "GPIO0": 1,
+    "GPIO18": 1,
+    "GPIO16": 0
+  },
+  "physical_button_presses_tested": false,
+  "power_management_registers_modified": false
+}
